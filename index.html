@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deyamor Atelier — Roupas infantis e adultas sob medida | Uberlândia/MG</title>
+<meta name="description" content="Deyamor Atelier — roupas infantis e adultas sob medida, feitas à mão em Uberlândia/MG. Vestidos de festa, temas, conjuntos coordenados. Encomendas pelo WhatsApp.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+  body { font-family: 'Quicksand', sans-serif; }
+  h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+  img { image-rendering: -webkit-optimize-contrast; object-fit: cover; }
+  .petal { position: absolute; border-radius: 50%; background: #fbcfe8; opacity: 0.55; animation: float 7s ease-in-out infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-18px) rotate(6deg); } }
+  .btn-amor { background: #e11d48; color: white; padding: 0.875rem 1.75rem; border-radius: 9999px; font-weight: 700; font-size: 0.875rem; letter-spacing: 0.05em; transition: all 0.3s ease; box-shadow: 0 10px 25px -5px rgba(225, 29, 72, 0.4); display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; }
+  .btn-amor:hover { background: #be123c; transform: translateY(-2px); box-shadow: 0 15px 30px -5px rgba(225, 29, 72, 0.6); }
+  .btn-borda { border: 2px solid #fecdd3; color: #e11d48; padding: 0.8125rem 1.5rem; border-radius: 9999px; font-weight: 700; font-size: 0.875rem; letter-spacing: 0.05em; transition: all 0.3s ease; background: rgba(255,255,255,0.8); display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; }
+  .btn-borda:hover { background: #fff1f2; border-color: #fda4af; transform: translateY(-2px); }
+  .card-produto { background: white; border-radius: 1.5rem; overflow: hidden; box-shadow: 0 4px 20px -2px rgba(244, 63, 94, 0.08); border: 1px solid #ffe4e6; transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1); }
+  .card-produto:hover { transform: translateY(-8px); box-shadow: 0 20px 35px -8px rgba(244, 63, 94, 0.22); border-color: #fda4af; }
+  .tag { display: inline-flex; align-items: center; gap: 0.375rem; padding: 0.35rem 0.85rem; border-radius: 9999px; font-size: 0.65rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; background: #ffe4e6; color: #be123c; }
+  .section-pad { padding: 5rem 1.25rem; }
+  @media (min-width: 1024px) { .section-pad { padding: 7.5rem 2rem; } }
+  .whatsapp-float {
+    position: fixed; bottom: 24px; right: 24px; z-index: 1000;
+    background: #25d366; color: white; width: 64px; height: 64px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(37,211,102,0.5);
+    animation: pulse-whatsapp 2.2s infinite; transition: transform 0.3s;
+  }
+  .whatsapp-float:hover { transform: scale(1.1); }
+  @keyframes pulse-whatsapp { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,0.65); } 70% { box-shadow: 0 0 0 16px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
+  .fita { background: repeating-linear-gradient(45deg, #fff1f2, #fff1f2 12px, #fff 12px, #fff 24px); }
+</style>
+</head>
+<body class="bg-[#fffcfd] text-rose-950/85 selection:bg-rose-200 overflow-x-hidden">
+
+<!-- Elementos decorativos flutuantes -->
+<div class="petal w-12 h-12 top-12 left-6 pointer-events-none" aria-hidden="true"></div>
+<div class="petal w-8 h-8 top-32 right-12 pointer-events-none" style="animation-delay:1s" aria-hidden="true"></div>
+<div class="petal w-10 h-10 bottom-32 left-16 pointer-events-none" style="animation-delay:2s" aria-hidden="true"></div>
+
+<!-- Botão Flutuante do WhatsApp -->
+<a href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Fale pelo WhatsApp">
+  <i data-lucide="message-circle" class="w-8 h-8"></i>
+</a>
+
+<!-- Navbar -->
+<nav class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-rose-100/80 shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+      <a href="#topo" class="flex items-center gap-3 group">
+        <img src="./img/logo.jpg" alt="Deyamor Atelier Logo" class="w-12 h-12 rounded-2xl object-cover shadow-md border border-rose-200 group-hover:scale-105 transition">
+        <div class="leading-tight">
+          <span class="block text-xl font-black text-rose-600 italic serif">Deyamor</span>
+          <span class="block text-[10px] font-bold uppercase tracking-[0.25em] text-rose-400">Atelier</span>
+        </div>
+      </a>
+      
+      <div class="hidden md:flex items-center gap-8 text-xs font-bold uppercase tracking-widest text-rose-500">
+        <a href="#sobre" class="hover:text-rose-700 transition">Sobre</a>
+        <a href="#servicos" class="hover:text-rose-700 transition">Serviços</a>
+        <a href="#galeria" class="hover:text-rose-700 transition">Galeria</a>
+        <a href="#agenda" class="hover:text-rose-700 transition">Agenda</a>
+        <a href="#depoimentos" class="hover:text-rose-700 transition">Avaliações</a>
+        <a href="#contato" class="hover:text-rose-700 transition">Contato</a>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Quero%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="hidden sm:inline-flex btn-borda !py-2.5 !px-5 text-xs">
+          <i data-lucide="calendar" class="w-4 h-4"></i> Orçamento
+        </a>
+        <button id="menuBtn" class="md:hidden p-2 text-rose-600 hover:bg-rose-50 rounded-xl transition" aria-label="Menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <div id="mobileMenu" class="hidden md:hidden pb-6 pt-2 flex flex-col gap-3 text-xs font-bold uppercase tracking-widest text-rose-600 border-t border-rose-100">
+      <a href="#sobre" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Sobre</a>
+      <a href="#servicos" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Serviços</a>
+      <a href="#galeria" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Galeria</a>
+      <a href="#agenda" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Agenda</a>
+      <a href="#depoimentos" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Avaliações</a>
+      <a href="#contato" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Contato</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="topo" class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative">
+  <div class="grid lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-7">
+      <span class="tag mb-6 shadow-sm">
+        <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Uberlândia/MG • Enviamos para todo o Brasil
+      </span>
+      <h1 class="text-4xl sm:text-6xl font-black text-rose-900 mb-6 leading-[1.08]">
+        Vestidos e roupas <span class="italic text-rose-600 font-serif">sob medida</span> para momentos inesquecíveis.
+      </h1>
+      <p class="text-lg text-rose-900/75 mb-8 leading-relaxed max-w-xl">
+        O <strong>Deyamor Atelier</strong> cria peças exclusivas, feitas à mão com todo o carinho para festas, aniversários, batizados e ocasiões especiais. Meninas, meninos e linha adulta.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Quero%20encomendar%20uma%20pe%C3%A7a%20sob%20medida." target="_blank" rel="noopener" class="btn-amor">
+          <i data-lucide="message-circle" class="w-5 h-5"></i> Encomendar pelo WhatsApp
+        </a>
+        <a href="#galeria" class="btn-borda">
+          <i data-lucide="sparkles" class="w-4 h-4"></i> Ver Galeria de Fotos
+        </a>
+      </div>
+      
+      <div class="mt-10 flex items-center gap-6 pt-6 border-t border-rose-100">
+        <div class="flex items-center gap-2">
+          <span class="text-2xl font-black text-rose-600">8.6+</span>
+          <span class="text-xs font-bold text-rose-900/60 uppercase">Mil seguidores<br>no Instagram</span>
+        </div>
+        <div class="w-px h-8 bg-rose-200"></div>
+        <div class="flex items-center gap-2">
+          <span class="text-2xl font-black text-rose-600">100%</span>
+          <span class="text-xs font-bold text-rose-900/60 uppercase">Feito à mão<br>com acabamento fino</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="lg:col-span-5 relative">
+      <div class="absolute -inset-4 bg-gradient-to-tr from-rose-200 to-pink-100 rounded-[2.5rem] -rotate-2 opacity-70" aria-hidden="true"></div>
+      <div class="relative bg-white p-3 rounded-[2rem] shadow-xl border border-rose-100">
+        <img src="./img/nova3_6738.jpg" alt="Vestido de Alta Costura" class="w-full h-[440px] object-cover rounded-2xl shadow-inner">
+        <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-rose-100 flex items-center gap-4">
+          <img src="./img/logo.jpg" alt="Logo" class="w-12 h-12 rounded-xl object-cover shadow-md border border-rose-200">
+          <div>
+            <p class="text-sm font-bold text-rose-900">Atendimento Personalizado</p>
+            <p class="text-xs text-rose-600 font-medium">Tiramos suas medidas e criamos do seu jeito</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Faixa de destaque -->
+<div class="fita py-5 border-y border-rose-100/80 shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 flex flex-wrap items-center justify-center gap-x-12 gap-y-3 text-xs font-extrabold uppercase tracking-[0.2em] text-rose-600">
+    <span class="flex items-center gap-2"><i data-lucide="scissors" class="w-4 h-4 text-rose-500"></i> Sob Medida</span>
+    <span class="flex items-center gap-2"><i data-lucide="heart" class="w-4 h-4 text-rose-500"></i> Festa & Temáticos</span>
+    <span class="flex items-center gap-2"><i data-lucide="sparkles" class="w-4 h-4 text-rose-500"></i> Acabamento Fino</span>
+    <span class="flex items-center gap-2"><i data-lucide="truck" class="w-4 h-4 text-rose-500"></i> Envio para todo o Brasil</span>
+  </div>
+</div>
+
+<!-- Sobre -->
+<section id="sobre" class="section-pad bg-white">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+    <div class="relative">
+      <div class="absolute -inset-4 bg-rose-50 rounded-[2.5rem] rotate-1" aria-hidden="true"></div>
+      <img src="./img/nova4_6739.jpg" alt="Deyamor Atelier Criação" class="relative rounded-2xl shadow-xl object-cover w-full h-[480px] border border-rose-100">
+    </div>
+    
+    <div>
+      <span class="tag mb-4">Conheça o Ateliê</span>
+      <h2 class="text-3xl sm:text-4xl font-black text-rose-900 mb-6">Amor e dedicação em cada ponto e detalhe</h2>
+      <p class="text-rose-900/75 text-lg mb-6 leading-relaxed">
+        Comandado por <strong>Deylani</strong> em <strong>Uberlândia (MG)</strong>, o Deyamor Atelier nasceu da paixão por transformar tecidos em sonhos. Cada vestido, conjunto ou fantasia é elaborado de forma única, respeitando o conforto e a alegria de quem vai vestir.
+      </p>
+      
+      <div class="grid sm:grid-cols-2 gap-4 mb-8">
+        <div class="p-4 rounded-2xl bg-rose-50/60 border border-rose-100">
+          <div class="text-rose-600 font-bold mb-1 flex items-center gap-2">
+            <i data-lucide="check-circle" class="w-4 h-4"></i> Exclusividade
+          </div>
+          <p class="text-xs text-rose-900/70">Peças únicas criadas especialmente para o seu evento.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-rose-50/60 border border-rose-100">
+          <div class="text-rose-600 font-bold mb-1 flex items-center gap-2">
+            <i data-lucide="check-circle" class="w-4 h-4"></i> Conforto
+          </div>
+          <p class="text-xs text-rose-900/70">Tecidos selecionados que não pinicam e vestem com perfeição.</p>
+        </div>
+      </div>
+
+      <a href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Quero%20saber%20mais%20sobre%20as%20encomendas." target="_blank" rel="noopener" class="btn-amor">
+        Falar com a Deylani agora <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Serviços -->
+<section id="servicos" class="section-pad bg-rose-50/40">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <span class="tag mb-4">O que fazemos</span>
+      <h2 class="text-3xl sm:text-4xl font-black text-rose-900 mb-4">Especialidades do Ateliê</h2>
+      <p class="text-rose-900/70 text-lg">Escolha o modelo, o tema e as cores. Nós transformamos sua ideia em realidade.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="card-produto p-6 flex flex-col justify-between">
+        <div>
+          <span class="tag mb-4">Infantil</span>
+          <h3 class="text-xl font-bold text-rose-900 mb-2">Vestidos de Festa</h3>
+          <p class="text-sm text-rose-900/70 leading-relaxed mb-6">Aniversários, daminhas, batizados e formaturas com rodados incríveis e acabamento impecável.</p>
+        </div>
+        <a href="https://wa.me/5534998959666?text=Quero%20or%C3%A7amento%20de%20Vestido%20de%20Festa" target="_blank" rel="noopener" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
+          Pedir orçamento <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+      <div class="card-produto p-6 flex flex-col justify-between">
+        <div>
+          <span class="tag mb-4">Temáticos</span>
+          <h3 class="text-xl font-bold text-rose-900 mb-2">Modelos Temáticos</h3>
+          <p class="text-sm text-rose-900/70 leading-relaxed mb-6">Princesas, personagens, circos e festas à fantasia feitas sob medida para o aniversário dos pequenos.</p>
+        </div>
+        <a href="https://wa.me/5534998959666?text=Quero%20or%C3%A7amento%20de%20Modelo%20Tem%C3%A1tico" target="_blank" rel="noopener" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
+          Pedir orçamento <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+      <div class="card-produto p-6 flex flex-col justify-between">
+        <div>
+          <span class="tag mb-4">Conjuntos</span>
+          <h3 class="text-xl font-bold text-rose-900 mb-2">Conjuntos Coordenados</h3>
+          <p class="text-sm text-rose-900/70 leading-relaxed mb-6">Looks combinando para irmãos, tal mãe tal filha/filho e conjuntos sociais infantis para meninos.</p>
+        </div>
+        <a href="https://wa.me/5534998959666?text=Quero%20or%C3%A7amento%20de%20Conjunto%20Coordenado" target="_blank" rel="noopener" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
+          Pedir orçamento <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+      <div class="card-produto p-6 flex flex-col justify-between">
+        <div>
+          <span class="tag mb-4">Adulto</span>
+          <h3 class="text-xl font-bold text-rose-900 mb-2">Moda Adulta</h3>
+          <p class="text-sm text-rose-900/70 leading-relaxed mb-6">Vestidos para mães, madrinhas, convidadas e peças sob medida com caimento perfeito.</p>
+        </div>
+        <a href="https://wa.me/5534998959666?text=Quero%20or%C3%A7amento%20de%20Moda%20Adulta" target="_blank" rel="noopener" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
+          Pedir orçamento <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Galeria com Alta Resolução -->
+<section id="galeria" class="section-pad bg-white">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <span class="tag mb-4">Nossas Criações</span>
+      <h2 class="text-3xl sm:text-4xl font-black text-rose-900 mb-4">Galeria de Trabalhos em Alta Definição</h2>
+      <p class="text-rose-900/70 text-lg">Fotos oficiais em alta resolução das peças confeccionadas com acabamento impecável.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="card-produto group">
+        <div class="overflow-hidden aspect-[3/4] bg-rose-50">
+          <img src="./img/nova3_6738.jpg" alt="Vestido Alta Costura" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-6">
+          <span class="tag mb-2">Alta Costura</span>
+          <h3 class="text-lg font-bold text-rose-900">Vestido de Festa Exclusivo</h3>
+          <p class="text-xs text-rose-900/60 mt-1">Confeccionado sob medida com riqueza de detalhes.</p>
+        </div>
+      </div>
+
+      <div class="card-produto group">
+        <div class="overflow-hidden aspect-[3/4] bg-rose-50">
+          <img src="./img/nova4_6739.jpg" alt="Vestido Princesa" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-6">
+          <span class="tag mb-2">Coleção Luxo</span>
+          <h3 class="text-lg font-bold text-rose-900">Vestido Princesa com Tule Armado</h3>
+          <p class="text-xs text-rose-900/60 mt-1">Perfeito para aniversários e datas especiais.</p>
+        </div>
+      </div>
+
+      <div class="card-produto group">
+        <div class="overflow-hidden aspect-[3/4] bg-rose-50">
+          <img src="./img/nova1_6736.jpg" alt="Conjunto Festa" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-6">
+          <span class="tag mb-2">Infantil</span>
+          <h3 class="text-lg font-bold text-rose-900">Conjunto Temático Sob Medida</h3>
+          <p class="text-xs text-rose-900/60 mt-1">Conforto e elegância para os pequenos.</p>
+        </div>
+      </div>
+
+      <div class="card-produto group">
+        <div class="overflow-hidden aspect-[3/4] bg-rose-50">
+          <img src="./img/nova2_6737.jpg" alt="Vestido Temático" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-6">
+          <span class="tag mb-2">Temático</span>
+          <h3 class="text-lg font-bold text-rose-900">Modelo Especial Temático</h3>
+          <p class="text-xs text-rose-900/60 mt-1">Criado exatamente conforme o tema da festa.</p>
+        </div>
+      </div>
+
+      <div class="card-produto group">
+        <div class="overflow-hidden aspect-[3/4] bg-rose-50">
+          <img src="./img/foto_nova_1000876716.jpg" alt="Vestido Longo" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-6">
+          <span class="tag mb-2">Festa & Daminha</span>
+          <h3 class="text-lg font-bold text-rose-900">Vestido Longo Daminha</h3>
+          <p class="text-xs text-rose-900/60 mt-1">Caimento fluido e acabamento impecável.</p>
+        </div>
+      </div>
+
+      <div class="card-produto group">
+        <div class="overflow-hidden aspect-[3/4] bg-rose-50">
+          <img src="./img/p2_satin_mae.jpg" alt="Tal Mãe Tal Filha" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+        </div>
+        <div class="p-6">
+          <span class="tag mb-2">Tal Mãe, Tal Filha</span>
+          <h3 class="text-lg font-bold text-rose-900">Conjunto Coordenado Satin</h3>
+          <p class="text-xs text-rose-900/60 mt-1">Harmonia perfeita para mãe e filha.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Agenda -->
+<section id="agenda" class="section-pad bg-rose-50/60 border-y border-rose-100">
+  <div class="max-w-4xl mx-auto text-center">
+    <span class="tag mb-4">Agenda do Ateliê</span>
+    <h2 class="text-3xl sm:text-4xl font-black text-rose-900 mb-4">Garanta sua data com antecedência</h2>
+    <p class="text-rose-900/75 text-lg mb-8 max-w-xl mx-auto">
+      Trabalhamos com produção exclusiva e artesanal. Nossa agenda de encomendas está aberta. Reserve o seu horário!
+    </p>
+    
+    <div class="bg-white p-8 sm:p-12 rounded-3xl shadow-xl border border-rose-100 max-w-2xl mx-auto text-left mb-8">
+      <div class="flex items-center justify-between pb-6 border-b border-rose-100 mb-6">
+        <div>
+          <span class="text-xs font-bold text-rose-500 uppercase tracking-widest">Status da Agenda</span>
+          <h3 class="text-xl font-black text-rose-900">Vagas Abertas para Encomendas</h3>
+        </div>
+        <span class="px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-700 text-xs font-bold uppercase tracking-wider animate-pulse">
+          ● Disponível
+        </span>
+      </div>
+      
+      <ul class="space-y-4 text-sm text-rose-900/80 mb-8 font-medium">
+        <li class="flex items-center gap-3"><i data-lucide="check" class="w-5 h-5 text-rose-600"></i> Atendimento com hora marcada</li>
+        <li class="flex items-center gap-3"><i data-lucide="check" class="w-5 h-5 text-rose-600"></i> Provas presenciais ou medição orientada online</li>
+        <li class="flex items-center gap-3"><i data-lucide="check" class="w-5 h-5 text-rose-600"></i> Prazo de confecção combinado conforme a data da sua festa</li>
+      </ul>
+
+      <a href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Gostaria%20de%20verificar%20a%20disponibilidade%20na%20agenda%20para%20minha%20data." target="_blank" rel="noopener" class="btn-amor w-full justify-center">
+        Verificar Disponibilidade na Agenda <i data-lucide="calendar" class="w-4 h-4"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Depoimentos -->
+<section id="depoimentos" class="section-pad bg-white">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <span class="tag mb-4">Depoimentos</span>
+      <h2 class="text-3xl sm:text-4xl font-black text-rose-900 mb-4">O que dizem nossas clientes</h2>
+      <p class="text-rose-900/70 text-lg">O carinho e a satisfação de quem já vestiu uma peça do Deyamor Atelier.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="p-8 rounded-3xl bg-rose-50/50 border border-rose-100 flex flex-col justify-between">
+        <p class="text-rose-900/80 text-sm italic mb-6 leading-relaxed">
+          "Simplesmente perfeito! O vestido da minha filha ficou impecável, todos elogiaram na festa de 5 anos. A Deylani é super atenciosa!"
+        </p>
+        <div>
+          <p class="font-bold text-rose-900 text-sm">Camila Mendonça</p>
+          <p class="text-xs text-rose-500 font-medium">Uberlândia / MG</p>
+        </div>
+      </div>
+
+      <div class="p-8 rounded-3xl bg-rose-50/50 border border-rose-100 flex flex-col justify-between">
+        <p class="text-rose-900/80 text-sm italic mb-6 leading-relaxed">
+          "Trabalho maravilhoso! Encomendei os conjuntos de tal mãe tal filha e superou todas as expectativas. Acabamento fino de verdade."
+        </p>
+        <div>
+          <p class="font-bold text-rose-900 text-sm">Juliana Souza</p>
+          <p class="text-xs text-rose-500 font-medium">Araguari / MG</p>
+        </div>
+      </div>
+
+      <div class="p-8 rounded-3xl bg-rose-50/50 border border-rose-100 flex flex-col justify-between">
+        <p class="text-rose-900/80 text-sm italic mb-6 leading-relaxed">
+          "Chegou super rápido e muito bem embalado. O tecido é macio, não machuca a criança e veste com um caimento lindo. Recomendo muito!"
+        </p>
+        <div>
+          <p class="font-bold text-rose-900 text-sm">Fernanda Lima</p>
+          <p class="text-xs text-rose-500 font-medium">São Paulo / SP</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contato / Rodapé -->
+<footer id="contato" class="bg-rose-950 text-rose-100 py-16 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center pb-12 border-b border-rose-900">
+    <div class="flex items-center gap-6">
+      <img src="./img/logo.jpg" alt="Logo" class="w-20 h-20 rounded-2xl object-cover border-2 border-rose-800 shadow-xl">
+      <div>
+        <span class="text-xs font-bold text-rose-400 uppercase tracking-widest block mb-1">Deyamor Atelier</span>
+        <h2 class="text-2xl sm:text-3xl font-black text-white mb-2">Pronta para encomendar seu vestido dos sonhos?</h2>
+        <p class="text-rose-300 text-xs leading-relaxed">Uberlândia/MG • Envio para todo o Brasil</p>
+      </div>
+    </div>
+    <div class="flex flex-col sm:flex-row gap-4 justify-start md:justify-end">
+      <a href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Quero%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="px-8 py-4 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm tracking-wide shadow-lg shadow-emerald-500/30 transition flex items-center justify-center gap-2">
+        <i data-lucide="message-circle" class="w-5 h-5"></i> Chamar no WhatsApp
+      </a>
+      <a href="https://www.instagram.com/deyamoratelier/" target="_blank" rel="noopener" class="px-8 py-4 rounded-full border border-rose-800 hover:bg-rose-900 text-white font-bold text-sm tracking-wide transition flex items-center justify-center gap-2">
+        <i data-lucide="instagram" class="w-5 h-5"></i> Instagram
+      </a>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-rose-400">
+    <div class="flex items-center gap-2">
+      <span class="text-lg">💖</span>
+      <span class="font-bold text-rose-200">Deyamor Atelier</span> — Uberlândia/MG
+    </div>
+    <p>© 2026 Deyamor Atelier. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script>
+  lucide.createIcons();
+  
+  // Menu mobile toggle
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+
+  // Fechar menu mobile ao clicar em um link
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden');
+    });
+  });
+</script>
+</body>
+</html>
