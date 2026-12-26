@@ -14,9 +14,9 @@
   img { image-rendering: -webkit-optimize-contrast; object-fit: cover; }
   .petal { position: absolute; border-radius: 50%; background: #fbcfe8; opacity: 0.55; animation: float 7s ease-in-out infinite; }
   @keyframes float { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-18px) rotate(6deg); } }
-  .btn-amor { background: #e11d48; color: white; padding: 0.875rem 1.75rem; border-radius: 9999px; font-weight: 700; font-size: 0.875rem; letter-spacing: 0.05em; transition: all 0.3s ease; box-shadow: 0 10px 25px -5px rgba(225, 29, 72, 0.4); display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; }
+  .btn-amor { background: #e11d48; color: white; padding: 0.875rem 1.75rem; border-radius: 9999px; font-weight: 700; font-size: 0.875rem; letter-spacing: 0.05em; transition: all 0.3s ease; box-shadow: 0 10px 25px -5px rgba(225, 29, 72, 0.4); display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; cursor: pointer; }
   .btn-amor:hover { background: #be123c; transform: translateY(-2px); box-shadow: 0 15px 30px -5px rgba(225, 29, 72, 0.6); }
-  .btn-borda { border: 2px solid #fecdd3; color: #e11d48; padding: 0.8125rem 1.5rem; border-radius: 9999px; font-weight: 700; font-size: 0.875rem; letter-spacing: 0.05em; transition: all 0.3s ease; background: rgba(255,255,255,0.8); display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; }
+  .btn-borda { border: 2px solid #fecdd3; color: #e11d48; padding: 0.8125rem 1.5rem; border-radius: 9999px; font-weight: 700; font-size: 0.875rem; letter-spacing: 0.05em; transition: all 0.3s ease; background: rgba(255,255,255,0.8); display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; cursor: pointer; }
   .btn-borda:hover { background: #fff1f2; border-color: #fda4af; transform: translateY(-2px); }
   .card-produto { background: white; border-radius: 1.5rem; overflow: hidden; box-shadow: 0 4px 20px -2px rgba(244, 63, 94, 0.08); border: 1px solid #ffe4e6; transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1); }
   .card-produto:hover { transform: translateY(-8px); box-shadow: 0 20px 35px -8px rgba(244, 63, 94, 0.22); border-color: #fda4af; }
@@ -68,9 +68,9 @@
       </div>
 
       <div class="flex items-center gap-3">
-        <a href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Quero%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="hidden sm:inline-flex btn-borda !py-2.5 !px-5 text-xs">
-          <i data-lucide="calendar" class="w-4 h-4"></i> Orçamento
-        </a>
+        <button onclick="openModal()" class="hidden sm:inline-flex btn-borda !py-2.5 !px-5 text-xs">
+          <i data-lucide="calculator" class="w-4 h-4"></i> Simular Orçamento
+        </button>
         <button id="menuBtn" class="md:hidden p-2 text-rose-600 hover:bg-rose-50 rounded-xl transition" aria-label="Menu">
           <i data-lucide="menu" class="w-6 h-6"></i>
         </button>
@@ -103,11 +103,11 @@
         O <strong>Deyamor Atelier</strong> cria peças exclusivas, feitas à mão com todo o carinho para festas, aniversários, batizados e ocasiões especiais. Meninas, meninos e linha adulta.
       </p>
       <div class="flex flex-col sm:flex-row gap-4">
-        <a href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Quero%20encomendar%20uma%20pe%C3%A7a%20sob%20medida." target="_blank" rel="noopener" class="btn-amor">
-          <i data-lucide="message-circle" class="w-5 h-5"></i> Encomendar pelo WhatsApp
-        </a>
+        <button onclick="openModal()" class="btn-amor">
+          <i data-lucide="sparkles" class="w-5 h-5"></i> Simular Orçamento Personalizado
+        </button>
         <a href="#galeria" class="btn-borda">
-          <i data-lucide="sparkles" class="w-4 h-4"></i> Ver Galeria de Fotos
+          <i data-lucide="image" class="w-4 h-4"></i> Ver Galeria de Fotos
         </a>
       </div>
       
@@ -180,9 +180,9 @@
         </div>
       </div>
 
-      <a href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Quero%20saber%20mais%20sobre%20as%20encomendas." target="_blank" rel="noopener" class="btn-amor">
+      <button onclick="openModal()" class="btn-amor">
         Falar com a Deylani agora <i data-lucide="arrow-right" class="w-4 h-4"></i>
-      </a>
+      </button>
     </div>
   </div>
 </section>
@@ -203,9 +203,9 @@
           <h3 class="text-xl font-bold text-rose-900 mb-2">Vestidos de Festa</h3>
           <p class="text-sm text-rose-900/70 leading-relaxed mb-6">Aniversários, daminhas, batizados e formaturas com rodados incríveis e acabamento impecável.</p>
         </div>
-        <a href="https://wa.me/5534998959666?text=Quero%20or%C3%A7amento%20de%20Vestido%20de%20Festa" target="_blank" rel="noopener" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
+        <button onclick="openModalWith('Vestido de Festa')" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
           Pedir orçamento <i data-lucide="chevron-right" class="w-4 h-4"></i>
-        </a>
+        </button>
       </div>
 
       <div class="card-produto p-6 flex flex-col justify-between">
@@ -214,9 +214,9 @@
           <h3 class="text-xl font-bold text-rose-900 mb-2">Modelos Temáticos</h3>
           <p class="text-sm text-rose-900/70 leading-relaxed mb-6">Princesas, personagens, circos e festas à fantasia feitas sob medida para o aniversário dos pequenos.</p>
         </div>
-        <a href="https://wa.me/5534998959666?text=Quero%20or%C3%A7amento%20de%20Modelo%20Tem%C3%A1tico" target="_blank" rel="noopener" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
+        <button onclick="openModalWith('Modelo Temático')" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
           Pedir orçamento <i data-lucide="chevron-right" class="w-4 h-4"></i>
-        </a>
+        </button>
       </div>
 
       <div class="card-produto p-6 flex flex-col justify-between">
@@ -225,9 +225,9 @@
           <h3 class="text-xl font-bold text-rose-900 mb-2">Conjuntos Coordenados</h3>
           <p class="text-sm text-rose-900/70 leading-relaxed mb-6">Looks combinando para irmãos, tal mãe tal filha/filho e conjuntos sociais infantis para meninos.</p>
         </div>
-        <a href="https://wa.me/5534998959666?text=Quero%20or%C3%A7amento%20de%20Conjunto%20Coordenado" target="_blank" rel="noopener" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
+        <button onclick="openModalWith('Conjunto Coordenado')" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
           Pedir orçamento <i data-lucide="chevron-right" class="w-4 h-4"></i>
-        </a>
+        </button>
       </div>
 
       <div class="card-produto p-6 flex flex-col justify-between">
@@ -236,15 +236,15 @@
           <h3 class="text-xl font-bold text-rose-900 mb-2">Moda Adulta</h3>
           <p class="text-sm text-rose-900/70 leading-relaxed mb-6">Vestidos para mães, madrinhas, convidadas e peças sob medida com caimento perfeito.</p>
         </div>
-        <a href="https://wa.me/5534998959666?text=Quero%20or%C3%A7amento%20de%20Moda%20Adulta" target="_blank" rel="noopener" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
+        <button onclick="openModalWith('Moda Adulta')" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
           Pedir orçamento <i data-lucide="chevron-right" class="w-4 h-4"></i>
-        </a>
+        </button>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Galeria com Alta Resolução -->
+<!-- Galeria -->
 <section id="galeria" class="section-pad bg-white">
   <div class="max-w-7xl mx-auto">
     <div class="text-center max-w-2xl mx-auto mb-16">
@@ -349,9 +349,9 @@
         <li class="flex items-center gap-3"><i data-lucide="check" class="w-5 h-5 text-rose-600"></i> Prazo de confecção combinado conforme a data da sua festa</li>
       </ul>
 
-      <a href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Gostaria%20de%20verificar%20a%20disponibilidade%20na%20agenda%20para%20minha%20data." target="_blank" rel="noopener" class="btn-amor w-full justify-center">
+      <button onclick="openModal()" class="btn-amor w-full justify-center">
         Verificar Disponibilidade na Agenda <i data-lucide="calendar" class="w-4 h-4"></i>
-      </a>
+      </button>
     </div>
   </div>
 </section>
@@ -429,6 +429,63 @@
   </div>
 </footer>
 
+<!-- MODAL DE ORÇAMENTO INTERATIVO -->
+<div id="budgetModal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm hidden p-4">
+  <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-rose-100 relative animate-in fade-in zoom-in duration-200">
+    <button onclick="closeModal()" class="absolute top-6 right-6 p-2 text-rose-400 hover:text-rose-700 rounded-full hover:bg-rose-50 transition">
+      <i data-lucide="x" class="w-6 h-6"></i>
+    </button>
+    
+    <div class="flex items-center gap-3 mb-6">
+      <div class="w-10 h-10 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center font-bold">
+        💖
+      </div>
+      <div>
+        <h3 class="text-xl font-black text-rose-900">Simular Orçamento</h3>
+        <p class="text-xs text-rose-600 font-medium">Preencha e envie direto para o WhatsApp da Deylani</p>
+      </div>
+    </div>
+
+    <form id="budgetForm" onsubmit="sendWhatsAppBudget(event)" class="space-y-4">
+      <div>
+        <label class="block text-xs font-bold text-rose-900 uppercase tracking-wider mb-1.5">Seu Nome</label>
+        <input type="text" id="clientName" required placeholder="Ex: Maria Silva" class="w-full px-4 py-3 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500 text-sm">
+      </div>
+
+      <div>
+        <label class="block text-xs font-bold text-rose-900 uppercase tracking-wider mb-1.5">Tipo de Peça / Serviço</label>
+        <select id="pieceType" class="w-full px-4 py-3 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500 text-sm bg-white">
+          <option value="Vestido de Festa">Vestido de Festa</option>
+          <option value="Modelo Temático">Modelo Temático</option>
+          <option value="Conjunto Coordenado">Conjunto Coordenado</option>
+          <option value="Moda Adulta">Moda Adulta</option>
+          <option value="Outro Modelo Sob Medida">Outro Modelo Sob Medida</option>
+        </select>
+      </div>
+
+      <div class="grid grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-bold text-rose-900 uppercase tracking-wider mb-1.5">Idade / Tamanho</label>
+          <input type="text" id="pieceSize" required placeholder="Ex: 5 anos / M" class="w-full px-4 py-3 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500 text-sm">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-rose-900 uppercase tracking-wider mb-1.5">Data do Evento</label>
+          <input type="text" id="eventDate" required placeholder="Ex: 15/05/2026" class="w-full px-4 py-3 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500 text-sm">
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-xs font-bold text-rose-900 uppercase tracking-wider mb-1.5">Observações / Tema / Cores</label>
+        <textarea id="pieceObs" rows="3" placeholder="Ex: Vestido rodado cor rosa bebê com laço dourado..." class="w-full px-4 py-3 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500 text-sm"></textarea>
+      </div>
+
+      <button type="submit" class="btn-amor w-full justify-center !py-4 text-sm mt-2">
+        <i data-lucide="message-circle" class="w-5 h-5"></i> Enviar Orçamento via WhatsApp
+      </button>
+    </form>
+  </div>
+</div>
+
 <script>
   lucide.createIcons();
   
@@ -436,15 +493,47 @@
   const menuBtn = document.getElementById('menuBtn');
   const mobileMenu = document.getElementById('mobileMenu');
   menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.add('hidden'); // Simplified or toggle
     mobileMenu.classList.toggle('hidden');
   });
 
-  // Fechar menu mobile ao clicar em um link
-  mobileMenu.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      mobileMenu.classList.add('hidden');
-    });
+  // Modal functions
+  const modal = document.getElementById('budgetModal');
+  const pieceTypeSelect = document.getElementById('pieceType');
+
+  function openModal() {
+    modal.classList.remove('hidden');
+  }
+
+  function openModalWith(type) {
+    modal.classList.remove('hidden');
+    if(pieceTypeSelect) {
+      pieceTypeSelect.value = type;
+    }
+  }
+
+  function closeModal() {
+    modal.classList.add('hidden');
+  }
+
+  // Fechar modal clicando fora
+  modal.addEventListener('click', (e) => {
+    if(e.target === modal) closeModal();
   });
+
+  function sendWhatsAppBudget(e) {
+    e.preventDefault();
+    const name = document.getElementById('clientName').value;
+    const type = document.getElementById('pieceType').value;
+    const size = document.getElementById('pieceSize').value;
+    const date = document.getElementById('eventDate').value;
+    const obs = document.getElementById('pieceObs').value;
+
+    const msg = `Olá, Deylani! Meu nome é *${name}*. Vim pelo site e gostaria de solicitar um orçamento:\n\n👗 *Peça:* ${type}\n📏 *Tamanho/Idade:* ${size}\n📅 *Data do Evento:* ${date}\n💬 *Detalhes:* ${obs}`;
+    const url = `https://wa.me/5534998959666?text=${encodeURIComponent(msg)}`;
+    window.open(url, '_blank');
+    closeModal();
+  }
 </script>
 </body>
 </html>
