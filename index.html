@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Deyamor Atelier — Roupas infantis e adultas sob medida | Uberlândia/MG</title>
 <meta name="description" content="Deyamor Atelier — roupas infantis e adultas sob medida, feitas à mão em Uberlândia/MG. Vestidos de festa, temas, conjuntos coordenados. Encomendas pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Deyamor Atelier — Roupas infantis e adultas sob medida | Uberlândia/MG">
+<meta property="og:description" content="Deyamor Atelier — roupas infantis e adultas sob medida, feitas à mão em Uberlândia/MG. Vestidos de festa, temas, conjuntos coordenados. Encomendas pelo WhatsApp.">
+<meta property="og:image" content="https://reisenzo862-hub.github.io/deyamor-atelier-site/img/nova3_6738.jpg">
+<meta property="og:url" content="https://reisenzo862-hub.github.io/deyamor-atelier-site/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Deyamor Atelier">
 <script src="https://cdn.tailwindcss.com"></script>
 <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&display=swap" rel="stylesheet">
 <script src="https://unpkg.com/lucide@latest"></script>
@@ -32,7 +39,29 @@
   .whatsapp-float:hover { transform: scale(1.1); }
   @keyframes pulse-whatsapp { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,0.65); } 70% { box-shadow: 0 0 0 16px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
   .fita { background: repeating-linear-gradient(45deg, #fff1f2, #fff1f2 12px, #fff 12px, #fff 24px); }
+  @media (prefers-reduced-motion: reduce) {
+    .petal, .whatsapp-float { animation: none !important; }
+    .btn-amor, .btn-borda, .animate-pulse { transition: none !important; animation: none !important; }
+  }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Deyamor Atelier",
+  "image": "https://reisenzo862-hub.github.io/deyamor-atelier-site/img/nova3_6738.jpg",
+  "url": "https://reisenzo862-hub.github.io/deyamor-atelier-site/",
+  "telephone": "+55 34 99895-9666",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Uberlândia",
+    "addressRegion": "MG",
+    "addressCountry": "BR"
+  },
+  "description": "Roupas infantis e adultas sob medida, feitas à mão em Uberlândia/MG. Vestidos de festa, modelos temáticos e conjuntos coordenados. Encomendas pelo WhatsApp.",
+  "sameAs": ["https://www.instagram.com/deyamoratelier/"]
+}
+</script>
 </head>
 <body class="bg-[#fffcfd] text-rose-950/85 selection:bg-rose-200 overflow-x-hidden">
 
@@ -51,7 +80,7 @@
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex items-center justify-between h-20">
       <a href="#topo" class="flex items-center gap-3 group">
-        <img src="./img/logo.jpg" alt="Deyamor Atelier Logo" class="w-12 h-12 rounded-2xl object-cover shadow-md border border-rose-200 group-hover:scale-105 transition">
+        <img src="./img/logo.jpg" alt="Deyamor Atelier Logo" width="412" height="313" class="w-12 h-12 rounded-2xl object-cover shadow-md border border-rose-200 group-hover:scale-105 transition">
         <div class="leading-tight">
           <span class="block text-xl font-black text-rose-600 italic serif">Deyamor</span>
           <span class="block text-[10px] font-bold uppercase tracking-[0.25em] text-rose-400">Atelier</span>
@@ -71,7 +100,7 @@
         <button onclick="openModal()" class="hidden sm:inline-flex btn-borda !py-2.5 !px-5 text-xs">
           <i data-lucide="calculator" class="w-4 h-4"></i> Simular Orçamento
         </button>
-        <button id="menuBtn" class="md:hidden p-2 text-rose-600 hover:bg-rose-50 rounded-xl transition" aria-label="Menu">
+        <button id="menuBtn" class="md:hidden p-2 text-rose-600 hover:bg-rose-50 rounded-xl transition" aria-label="Menu" aria-expanded="false">
           <i data-lucide="menu" class="w-6 h-6"></i>
         </button>
       </div>
@@ -85,6 +114,7 @@
       <a href="#agenda" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Agenda</a>
       <a href="#depoimentos" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Avaliações</a>
       <a href="#contato" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Contato</a>
+      <a href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="py-2 px-3 hover:bg-rose-50 rounded-lg">WhatsApp</a>
     </div>
   </div>
 </nav>
@@ -127,9 +157,9 @@
     <div class="lg:col-span-5 relative">
       <div class="absolute -inset-4 bg-gradient-to-tr from-rose-200 to-pink-100 rounded-[2.5rem] -rotate-2 opacity-70" aria-hidden="true"></div>
       <div class="relative bg-white p-3 rounded-[2rem] shadow-xl border border-rose-100">
-        <img src="./img/nova3_6738.jpg" alt="Vestido de Alta Costura" class="w-full h-[440px] object-cover rounded-2xl shadow-inner">
+        <img src="./img/nova3_6738.jpg" alt="Vestido de Alta Costura" width="1121" height="1680" class="w-full h-[440px] object-cover rounded-2xl shadow-inner">
         <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-rose-100 flex items-center gap-4">
-          <img src="./img/logo.jpg" alt="Logo" class="w-12 h-12 rounded-xl object-cover shadow-md border border-rose-200">
+          <img src="./img/logo.jpg" alt="Logo" width="412" height="313" class="w-12 h-12 rounded-xl object-cover shadow-md border border-rose-200">
           <div>
             <p class="text-sm font-bold text-rose-900">Atendimento Personalizado</p>
             <p class="text-xs text-rose-600 font-medium">Tiramos suas medidas e criamos do seu jeito</p>
@@ -155,7 +185,7 @@
   <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
     <div class="relative">
       <div class="absolute -inset-4 bg-rose-50 rounded-[2.5rem] rotate-1" aria-hidden="true"></div>
-      <img src="./img/nova4_6739.jpg" alt="Deyamor Atelier Criação" class="relative rounded-2xl shadow-xl object-cover w-full h-[480px] border border-rose-100">
+      <img src="./img/nova4_6739.jpg" alt="Deyamor Atelier Criação" width="1121" height="1680" class="relative rounded-2xl shadow-xl object-cover w-full h-[480px] border border-rose-100">
     </div>
     
     <div>
@@ -256,7 +286,9 @@
     <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
       <div class="card-produto group">
         <div class="overflow-hidden aspect-[3/4] bg-rose-50">
-          <img src="./img/nova3_6738.jpg" alt="Vestido Alta Costura" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <a href="./img/nova3_6738.jpg" target="_blank" rel="noopener" aria-label="Ampliar foto: Vestido Alta Costura" onclick="openLightbox('./img/nova3_6738.jpg'); return false;">
+            <img src="./img/nova3_6738.jpg" alt="Vestido Alta Costura" loading="lazy" width="1121" height="1680" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          </a>
         </div>
         <div class="p-6">
           <span class="tag mb-2">Alta Costura</span>
@@ -267,7 +299,9 @@
 
       <div class="card-produto group">
         <div class="overflow-hidden aspect-[3/4] bg-rose-50">
-          <img src="./img/nova4_6739.jpg" alt="Vestido Princesa" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <a href="./img/nova4_6739.jpg" target="_blank" rel="noopener" aria-label="Ampliar foto: Vestido Princesa" onclick="openLightbox('./img/nova4_6739.jpg'); return false;">
+            <img src="./img/nova4_6739.jpg" alt="Vestido Princesa" loading="lazy" width="1121" height="1680" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          </a>
         </div>
         <div class="p-6">
           <span class="tag mb-2">Coleção Luxo</span>
@@ -278,7 +312,9 @@
 
       <div class="card-produto group">
         <div class="overflow-hidden aspect-[3/4] bg-rose-50">
-          <img src="./img/nova1_6736.jpg" alt="Conjunto Festa" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <a href="./img/nova1_6736.jpg" target="_blank" rel="noopener" aria-label="Ampliar foto: Conjunto Festa" onclick="openLightbox('./img/nova1_6736.jpg'); return false;">
+            <img src="./img/nova1_6736.jpg" alt="Conjunto Festa" loading="lazy" width="900" height="1200" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          </a>
         </div>
         <div class="p-6">
           <span class="tag mb-2">Infantil</span>
@@ -289,7 +325,9 @@
 
       <div class="card-produto group">
         <div class="overflow-hidden aspect-[3/4] bg-rose-50">
-          <img src="./img/nova2_6737.jpg" alt="Vestido Temático" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <a href="./img/nova2_6737.jpg" target="_blank" rel="noopener" aria-label="Ampliar foto: Vestido Temático" onclick="openLightbox('./img/nova2_6737.jpg'); return false;">
+            <img src="./img/nova2_6737.jpg" alt="Vestido Temático" loading="lazy" width="801" height="1200" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          </a>
         </div>
         <div class="p-6">
           <span class="tag mb-2">Temático</span>
@@ -300,7 +338,9 @@
 
       <div class="card-produto group">
         <div class="overflow-hidden aspect-[3/4] bg-rose-50">
-          <img src="./img/foto_nova_1000876716.jpg" alt="Vestido Longo" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <a href="./img/foto_nova_1000876716.jpg" target="_blank" rel="noopener" aria-label="Ampliar foto: Vestido Longo" onclick="openLightbox('./img/foto_nova_1000876716.jpg'); return false;">
+            <img src="./img/foto_nova_1000876716.jpg" alt="Vestido Longo" loading="lazy" width="844" height="1400" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          </a>
         </div>
         <div class="p-6">
           <span class="tag mb-2">Festa & Daminha</span>
@@ -311,7 +351,9 @@
 
       <div class="card-produto group">
         <div class="overflow-hidden aspect-[3/4] bg-rose-50">
-          <img src="./img/p2_satin_mae.jpg" alt="Tal Mãe Tal Filha" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          <a href="./img/p2_satin_mae.jpg" target="_blank" rel="noopener" aria-label="Ampliar foto: Tal Mãe Tal Filha" onclick="openLightbox('./img/p2_satin_mae.jpg'); return false;">
+            <img src="./img/p2_satin_mae.jpg" alt="Tal Mãe Tal Filha" loading="lazy" width="625" height="799" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+          </a>
         </div>
         <div class="p-6">
           <span class="tag mb-2">Tal Mãe, Tal Filha</span>
@@ -403,7 +445,7 @@
 <footer id="contato" class="bg-rose-950 text-rose-100 py-16 px-4 sm:px-6 lg:px-8">
   <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center pb-12 border-b border-rose-900">
     <div class="flex items-center gap-6">
-      <img src="./img/logo.jpg" alt="Logo" class="w-20 h-20 rounded-2xl object-cover border-2 border-rose-800 shadow-xl">
+      <img src="./img/logo.jpg" alt="Logo" width="412" height="313" class="w-20 h-20 rounded-2xl object-cover border-2 border-rose-800 shadow-xl">
       <div>
         <span class="text-xs font-bold text-rose-400 uppercase tracking-widest block mb-1">Deyamor Atelier</span>
         <h2 class="text-2xl sm:text-3xl font-black text-white mb-2">Pronta para encomendar seu vestido dos sonhos?</h2>
@@ -429,10 +471,18 @@
   </div>
 </footer>
 
+<!-- LIGHTBOX da Galeria -->
+<div id="lightbox" class="fixed inset-0 z-50 flex items-center justify-center bg-black/90 p-4 hidden" role="dialog" aria-modal="true" aria-label="Foto ampliada da galeria">
+  <button onclick="closeLightbox()" class="absolute top-4 right-4 p-2 text-white bg-white/10 hover:bg-white/20 rounded-full transition" aria-label="Fechar foto ampliada">
+    <i data-lucide="x" class="w-7 h-7"></i>
+  </button>
+  <img id="lightboxImg" src="" alt="Foto ampliada da galeria" class="max-w-full max-h-[85vh] rounded-2xl shadow-2xl">
+</div>
+
 <!-- MODAL DE ORÇAMENTO INTERATIVO -->
-<div id="budgetModal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm hidden p-4">
+<div id="budgetModal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm hidden p-4" role="dialog" aria-modal="true" aria-label="Simular orçamento pelo WhatsApp">
   <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-rose-100 relative animate-in fade-in zoom-in duration-200">
-    <button onclick="closeModal()" class="absolute top-6 right-6 p-2 text-rose-400 hover:text-rose-700 rounded-full hover:bg-rose-50 transition">
+    <button onclick="closeModal()" aria-label="Fechar janela de orçamento" class="absolute top-6 right-6 p-2 text-rose-400 hover:text-rose-700 rounded-full hover:bg-rose-50 transition">
       <i data-lucide="x" class="w-6 h-6"></i>
     </button>
     
@@ -488,12 +538,37 @@
 
 <script>
   lucide.createIcons();
-  
+
+  // Lightbox da galeria
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  function openLightbox(src) {
+    if (!src) return;
+    lightboxImg.setAttribute('src', src);
+    lightbox.classList.remove('hidden');
+  }
+  function closeLightbox() {
+    lightboxImg.removeAttribute('src');
+    lightbox.classList.add('hidden');
+  }
+  if (lightbox) {
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closeModal();
+      closeLightbox();
+    }
+  });
+
   // Menu mobile toggle
   const menuBtn = document.getElementById('menuBtn');
   const mobileMenu = document.getElementById('mobileMenu');
   menuBtn.addEventListener('click', () => {
-    mobileMenu.classList.add('hidden'); // Simplified or toggle
+    const agoraAberto = !mobileMenu.classList.contains('hidden');
+    menuBtn.setAttribute('aria-expanded', String(!agoraAberto));
     mobileMenu.classList.toggle('hidden');
   });
 
