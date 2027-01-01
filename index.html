@@ -1,614 +1,478 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deyamor Atelier — Roupas infantis e adultas sob medida | Uberlândia/MG</title>
-<meta name="description" content="Deyamor Atelier — roupas infantis e adultas sob medida, feitas à mão em Uberlândia/MG. Vestidos de festa, temas, conjuntos coordenados. Encomendas pelo WhatsApp.">
+<meta name="description" content="Roupas infantis e adultas sob medida, feitas à mão em Uberlândia/MG. Vestidos de festa, temas e conjuntos coordenados. Peça seu orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#fff7f8">
+<link rel="canonical" href="https://reisenzo862-hub.github.io/deyamor-atelier-site/">
+<link rel="icon" type="image/png" href="./img/icone.png">
+<link rel="apple-touch-icon" href="./img/icone.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Deyamor Atelier — Roupas infantis e adultas sob medida | Uberlândia/MG">
-<meta property="og:description" content="Deyamor Atelier — roupas infantis e adultas sob medida, feitas à mão em Uberlândia/MG. Vestidos de festa, temas, conjuntos coordenados. Encomendas pelo WhatsApp.">
+<meta property="og:title" content="Deyamor Atelier — Roupas sob medida | Uberlândia/MG">
+<meta property="og:description" content="Vestidos de festa, temas e conjuntos feitos à mão. Peça seu orçamento pelo WhatsApp.">
 <meta property="og:image" content="https://reisenzo862-hub.github.io/deyamor-atelier-site/img/nova3_6738.jpg">
 <meta property="og:url" content="https://reisenzo862-hub.github.io/deyamor-atelier-site/">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Deyamor Atelier">
-<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&display=swap" rel="stylesheet">
-<script src="https://unpkg.com/lucide@latest"></script>
-<style>
-  body { font-family: 'Quicksand', sans-serif; }
-  h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
-  img { image-rendering: -webkit-optimize-contrast; object-fit: cover; }
-  .petal { position: absolute; border-radius: 50%; background: #fbcfe8; opacity: 0.55; animation: float 7s ease-in-out infinite; }
-  @keyframes float { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-18px) rotate(6deg); } }
-  .btn-amor { background: #e11d48; color: white; padding: 0.875rem 1.75rem; border-radius: 9999px; font-weight: 700; font-size: 0.875rem; letter-spacing: 0.05em; transition: all 0.3s ease; box-shadow: 0 10px 25px -5px rgba(225, 29, 72, 0.4); display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; cursor: pointer; }
-  .btn-amor:hover { background: #be123c; transform: translateY(-2px); box-shadow: 0 15px 30px -5px rgba(225, 29, 72, 0.6); }
-  .btn-borda { border: 2px solid #fecdd3; color: #e11d48; padding: 0.8125rem 1.5rem; border-radius: 9999px; font-weight: 700; font-size: 0.875rem; letter-spacing: 0.05em; transition: all 0.3s ease; background: rgba(255,255,255,0.8); display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; cursor: pointer; }
-  .btn-borda:hover { background: #fff1f2; border-color: #fda4af; transform: translateY(-2px); }
-  .card-produto { background: white; border-radius: 1.5rem; overflow: hidden; box-shadow: 0 4px 20px -2px rgba(244, 63, 94, 0.08); border: 1px solid #ffe4e6; transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1); }
-  .card-produto:hover { transform: translateY(-8px); box-shadow: 0 20px 35px -8px rgba(244, 63, 94, 0.22); border-color: #fda4af; }
-  .tag { display: inline-flex; align-items: center; gap: 0.375rem; padding: 0.35rem 0.85rem; border-radius: 9999px; font-size: 0.65rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; background: #ffe4e6; color: #be123c; }
-  .section-pad { padding: 5rem 1.25rem; }
-  @media (min-width: 1024px) { .section-pad { padding: 7.5rem 2rem; } }
-  .whatsapp-float {
-    position: fixed; bottom: 24px; right: 24px; z-index: 1000;
-    background: #25d366; color: white; width: 64px; height: 64px; border-radius: 50%;
-    display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 25px rgba(37,211,102,0.5);
-    animation: pulse-whatsapp 2.2s infinite; transition: transform 0.3s;
-  }
-  .whatsapp-float:hover { transform: scale(1.1); }
-  @keyframes pulse-whatsapp { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,0.65); } 70% { box-shadow: 0 0 0 16px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
-  .fita { background: repeating-linear-gradient(45deg, #fff1f2, #fff1f2 12px, #fff 12px, #fff 24px); }
-  @media (prefers-reduced-motion: reduce) {
-    .petal, .whatsapp-float { animation: none !important; }
-    .btn-amor, .btn-borda, .animate-pulse { transition: none !important; animation: none !important; }
-  }
-</style>
+<link rel="preload" as="image" href="./img/azul-frente.webp">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Deyamor Atelier",
-  "image": "https://reisenzo862-hub.github.io/deyamor-atelier-site/img/nova3_6738.jpg",
-  "url": "https://reisenzo862-hub.github.io/deyamor-atelier-site/",
-  "telephone": "+55 34 99895-9666",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Uberlândia",
-    "addressRegion": "MG",
-    "addressCountry": "BR"
-  },
-  "description": "Roupas infantis e adultas sob medida, feitas à mão em Uberlândia/MG. Vestidos de festa, modelos temáticos e conjuntos coordenados. Encomendas pelo WhatsApp.",
-  "sameAs": ["https://www.instagram.com/deyamoratelier/"]
-}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Deyamor Atelier","image":"https://reisenzo862-hub.github.io/deyamor-atelier-site/img/nova3_6738.jpg","url":"https://reisenzo862-hub.github.io/deyamor-atelier-site/","telephone":"+55 34 99895-9666","address":{"@type":"PostalAddress","addressLocality":"Uberlândia","addressRegion":"MG","addressCountry":"BR"},"description":"Roupas infantis e adultas sob medida, feitas à mão em Uberlândia/MG.","sameAs":["https://www.instagram.com/deyamoratelier/"]}
 </script>
+<style>
+:root{--vinho:#4c0519;--titulo:#881337;--texto:#6b2a3d;--rosa:#e11d48;--rosa-e:#be123c;--borda:#ffe4e6;--claro:#fff1f2;--fundo:#fffbfc}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:Quicksand,system-ui,sans-serif;background:var(--fundo);color:var(--texto);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif;color:var(--titulo);line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2.1rem,7vw,3.7rem);font-weight:900}
+h2{font-size:clamp(1.7rem,5vw,2.4rem);font-weight:900;margin-bottom:.75rem}
+h3{font-size:1.15rem}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:3px solid var(--rosa);outline-offset:3px}
+.ic{width:1.15em;height:1.15em;flex:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+@media(min-width:900px){section{padding:104px 0}}
+.centro{text-align:center;max-width:620px;margin:0 auto 40px}
+.tag{display:inline-flex;align-items:center;gap:.4rem;padding:.35rem .85rem;border-radius:99px;background:var(--borda);color:var(--rosa-e);font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.09em;margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:50px;padding:.8rem 1.5rem;border-radius:99px;font-weight:700;font-size:.95rem;text-align:center;border:2px solid transparent;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-1{background:var(--rosa);color:#fff;box-shadow:0 10px 24px -8px rgba(225,29,72,.6)}
+.btn-1:hover{background:var(--rosa-e)}
+.btn-2{background:#fff;color:var(--rosa-e);border-color:#fecdd3}
+.btn-zap{background:#0f7a3d;color:#fff}
+
+header{position:sticky;top:0;z-index:20;background:rgba(255,251,252,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--borda)}
+.barra{display:flex;align-items:center;justify-content:space-between;height:68px}
+.marca{display:flex;align-items:center;gap:10px}
+.marca img{width:46px;height:44px;border-radius:12px}
+.marca b{display:block;font:italic 900 1.3rem/1 'Playfair Display',Georgia,serif;color:var(--rosa)}
+.marca small{display:block;font-size:.6rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--rosa-e)}
+nav{display:none}
+nav a{display:block;padding:14px 4px;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--rosa-e)}
+#menuBtn{width:46px;height:46px;display:grid;place-items:center;color:var(--rosa-e);font-size:1.5rem}
+nav.aberto{display:block;position:absolute;left:0;right:0;top:68px;background:#fff;padding:6px 20px 16px;box-shadow:0 20px 30px -18px rgba(76,5,25,.35);max-height:calc(100vh - 68px);overflow:auto}
+@media(min-width:900px){nav{display:flex;gap:24px}nav a:hover{color:var(--rosa)}#menuBtn{display:none}}
+
+.hero{padding:36px 0 56px}
+.hero .wrap{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.hero{padding:72px 0}.hero .wrap{grid-template-columns:1.25fr 1fr}}
+h1 em{color:var(--rosa)}
+.lead{font-size:1.06rem;margin:18px 0 26px;max-width:34em}
+.acoes{display:flex;flex-direction:column;gap:12px}
+@media(min-width:540px){.acoes{flex-direction:row}}
+.numeros{display:flex;gap:28px;margin-top:30px;padding-top:22px;border-top:1px solid var(--borda)}
+.numeros div{display:flex;flex-direction:column;font-size:.72rem;font-weight:700;text-transform:uppercase;line-height:1.35}
+.numeros b{font-size:1.5rem;color:var(--rosa);text-transform:none}
+.moldura{background:#fff;padding:10px;border-radius:200px 200px 28px 28px;border:1px solid var(--borda);box-shadow:0 30px 50px -30px rgba(136,19,55,.45);width:100%;max-width:430px;justify-self:center}
+.moldura img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 78%;border-radius:190px 190px 20px 20px}
+.fita{background:repeating-linear-gradient(45deg,#fff1f2 0 12px,#fff 12px 24px);border-block:1px solid var(--borda);padding:18px 0}
+.fita ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--rosa-e)}
+.fita li{display:flex;align-items:center;gap:8px}
+@media(min-width:800px){.fita ul{display:flex;justify-content:center;gap:48px}}
+
+.branco{background:#fff}.rosado{background:#fff5f6}
+.filtros{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:28px}
+.filtros button{min-height:44px;padding:0 18px;border-radius:99px;border:2px solid #fecdd3;font-weight:700;font-size:.85rem;color:var(--rosa-e);background:#fff}
+.filtros button[aria-pressed=true]{background:var(--rosa);border-color:var(--rosa);color:#fff}
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(min-width:800px){.galeria{grid-template-columns:repeat(4,1fr);gap:20px}}
+.foto{display:block;width:100%;text-align:left;border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--borda);transition:transform .25s,box-shadow .25s}
+.foto:hover{transform:translateY(-4px);box-shadow:0 18px 30px -18px rgba(136,19,55,.45)}
+.foto[hidden]{display:none}
+.foto img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.foto span{display:block;padding:10px 12px 14px;font-weight:700;font-size:.85rem;color:var(--titulo);line-height:1.35}
+.dica{text-align:center;font-size:.9rem;margin-top:24px}
+
+.cards{display:grid;gap:14px}
+@media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.cards{grid-template-columns:repeat(4,1fr)}}
+.card{background:#fff;border:1px solid var(--borda);border-radius:22px;padding:22px;display:flex;flex-direction:column;align-items:flex-start}
+.card p{font-size:.93rem;margin:8px 0 14px;flex:1}
+.card button{display:inline-flex;align-items:center;gap:4px;min-height:44px;color:var(--rosa-e);font-weight:700;font-size:.85rem}
+
+.duas{display:grid;gap:36px;align-items:center}
+@media(min-width:900px){.duas{grid-template-columns:1fr 1fr;gap:56px}}
+.duas figure img{width:100%;max-height:520px;object-fit:cover;border-radius:24px}
+.duas figcaption{font-size:.8rem;text-align:center;margin-top:8px}
+.lista{list-style:none;margin:22px 0 28px}
+.lista li{display:flex;gap:12px;margin-bottom:14px}
+.lista .ic{color:var(--rosa);margin-top:4px}
+.passos{list-style:none;display:grid;gap:14px;counter-reset:p;margin-bottom:30px}
+@media(min-width:800px){.passos{grid-template-columns:repeat(3,1fr)}}
+.passos li{counter-increment:p;background:#fff;border:1px solid var(--borda);border-radius:22px;padding:22px}
+.passos li::before{content:counter(p);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--rosa);color:#fff;font-weight:700;margin-bottom:12px}
+.status{display:inline-block;padding:.4rem 1rem;border-radius:99px;background:#d1fae5;color:#065f46;font-weight:700;font-size:.8rem;margin-bottom:18px}
+
+.depo{display:grid;gap:16px}
+@media(min-width:800px){.depo{grid-template-columns:repeat(3,1fr)}}
+.depo figure{background:var(--claro);border:1px solid var(--borda);border-radius:22px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.depo blockquote{font-style:italic;font-size:.95rem}
+.depo figcaption b{display:block;color:var(--titulo)}
+.depo figcaption small{color:var(--rosa-e)}
+.faq{max-width:720px;margin:0 auto}
+details{background:#fff;border:1px solid var(--borda);border-radius:16px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;padding:16px 18px;font-weight:700;color:var(--titulo)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;color:var(--rosa)}
+details[open] summary::after{content:"−"}
+details p{padding:0 18px 18px}
+
+footer{background:var(--vinho);color:#fecdd3;padding:56px 0 96px;text-align:center}
+footer h2{color:#fff}
+footer .acoes{justify-content:center;margin:24px 0 36px}
+footer .btn-2{background:transparent;color:#fff;border-color:#9f1239}
+footer small{display:block;border-top:1px solid #881337;padding-top:22px}
+
+.zap{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:15;width:58px;height:58px;border-radius:50%;background:#1faa53;color:#fff;display:grid;place-items:center;font-size:1.7rem;box-shadow:0 8px 24px rgba(15,122,61,.45);transition:opacity .25s}
+.zap.oculto{opacity:0;visibility:hidden}
+
+dialog{border:0;padding:0;margin:auto;color:var(--texto)}
+dialog::backdrop{background:rgba(30,2,10,.82)}
+html:has(dialog[open]){overflow:hidden}
+.fechar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:1.4rem}
+#modal{width:min(520px,calc(100% - 24px));max-height:calc(100dvh - 24px);border-radius:24px;background:#fff;overflow:auto}
+#modal .topo{position:sticky;top:0;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 14px 10px 22px;border-bottom:1px solid var(--borda)}
+#modal form{padding:18px 22px 22px;display:grid;gap:14px}
+label{display:grid;gap:5px;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--titulo);min-width:0}
+input,select,textarea{width:100%;min-height:48px;padding:11px 13px;border:1px solid #fda4af;border-radius:12px;background:#fff;font-size:16px;text-transform:none;letter-spacing:0;font-weight:500}
+.par{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+input[type=date]{min-width:0;-webkit-appearance:none;appearance:none;display:block}
+#ref{display:flex;gap:12px;align-items:center;background:var(--claro);border-radius:14px;padding:8px;font-size:.85rem;font-weight:700}
+#ref[hidden]{display:none}
+#ref img{width:52px;height:64px;object-fit:cover;border-radius:8px}
+#zoom{width:min(560px,calc(100% - 20px));max-height:calc(100dvh - 20px);background:transparent;overflow:visible;text-align:center}
+#zoom[open]{display:flex;flex-direction:column;gap:12px}
+#zoomImg{width:100%;height:auto;max-height:calc(100dvh - 190px);object-fit:contain;border-radius:14px}
+#zoomTxt{color:#fff;font-weight:700}
+.zbar{display:flex;gap:10px;align-items:center;justify-content:center}
+.zbar .fechar{background:rgba(255,255,255,.16);color:#fff;flex:none}
+#zoom>.fechar{align-self:flex-end;background:rgba(255,255,255,.16);color:#fff}
+/* capa */
+body{overflow-x:clip}
+.hero{padding:22px 0 44px;background:radial-gradient(120% 70% at 50% 0,#ffdfe6 0,#fff1f3 45%,var(--fundo) 100%)}
+.hero .wrap{gap:26px}
+.vitrine{display:grid;grid-template-columns:1fr 1.45fr 1fr;gap:8px;align-items:end;width:100%;max-width:520px;justify-self:center}
+.arco{display:block;background:#fff;padding:5px;border-radius:999px 999px 18px 18px;box-shadow:0 22px 36px -22px rgba(136,19,55,.55)}
+.arco img{width:100%;border-radius:999px 999px 14px 14px;object-fit:cover}
+.meio img{aspect-ratio:3/5;object-position:50% 80%}
+.lado{margin-bottom:-12px}
+.lado img{aspect-ratio:1/2}
+.texto{text-align:center}
+.texto .acoes{justify-content:center}
+.texto .lead{margin-inline:auto}
+.texto .numeros{justify-content:center}
+@media(min-width:900px){.hero{padding:64px 0}.hero .wrap{grid-template-columns:1fr 1fr}.texto{order:-1;text-align:left}.texto .acoes,.texto .numeros{justify-content:flex-start}.texto .lead{margin-inline:0}}
+.arco{animation:sobe .7s both}.meio{animation-delay:.12s}.lado:last-child{animation-delay:.24s}
+@keyframes sobe{from{opacity:0;transform:translateY(22px)}}
+/* mae e filha */
+.dupla{background:var(--vinho);color:#fecdd3}
+.dupla h2{color:#fff;font-size:clamp(2.2rem,9vw,3.4rem)}
+.dupla h2 em{color:#fda4af}
+.dupla p{margin-bottom:24px}
+.dupla .tag{background:rgba(255,255,255,.12);color:#fecdd3}
+.par-fotos{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-bottom:22px}
+.par-fotos img{width:100%;aspect-ratio:3/4.4;object-fit:cover;border-radius:999px 999px 18px 18px;border:3px solid rgba(255,255,255,.85)}
+.par-fotos img+img{transform:translateY(22px)}
+/* formulario */
+fieldset{border:0;display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+legend{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--titulo);margin-bottom:6px}
+.chip{display:block;position:relative;text-transform:none;letter-spacing:0;font-size:.9rem}
+.chip input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+.chip span{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:99px;border:2px solid #fecdd3;cursor:pointer}
+.chip input:checked+span{background:var(--rosa);border-color:var(--rosa);color:#fff}
+.chip input:focus-visible+span{outline:3px solid var(--rosa);outline-offset:2px}
+#faltam{font-weight:700;font-size:.9rem;color:#065f46;background:#d1fae5;border-radius:12px;padding:9px 13px}
+/* depoimentos deslizam no celular */
+@media(max-width:799px){.depo{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 14px;scroll-padding:0 20px}.depo figure{flex:0 0 84%;scroll-snap-align:start}}
+.deslize{text-align:center;font-size:.8rem;margin-top:6px}@media(min-width:800px){.deslize{display:none}}
+/* surgir ao rolar */
+.surge{opacity:0;transform:translateY(24px)}
+.surge.visto{opacity:1;transform:none;transition:opacity .6s,transform .6s}
+/* barra fixa */
+.barrinha{position:fixed;left:0;right:0;bottom:0;z-index:15;display:grid;grid-template-columns:1fr 1.35fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--borda);transition:transform .3s,visibility .3s}
+.barrinha .btn{min-height:48px;padding:.5rem .8rem;font-size:.9rem}
+.barrinha.oculto{transform:translateY(100%);visibility:hidden}
+.zap{display:none}
+@media(min-width:900px){.barrinha{display:none}.zap{display:grid}}
+@media(prefers-reduced-motion:reduce){.arco{animation:none}.surge{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
 </head>
-<body class="bg-[#fffcfd] text-rose-950/85 selection:bg-rose-200 overflow-x-hidden">
-
-<!-- Elementos decorativos flutuantes -->
-<div class="petal w-12 h-12 top-12 left-6 pointer-events-none" aria-hidden="true"></div>
-<div class="petal w-8 h-8 top-32 right-12 pointer-events-none" style="animation-delay:1s" aria-hidden="true"></div>
-<div class="petal w-10 h-10 bottom-32 left-16 pointer-events-none" style="animation-delay:2s" aria-hidden="true"></div>
-
-<!-- Botão Flutuante do WhatsApp -->
-<a href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Fale pelo WhatsApp">
-  <i data-lucide="message-circle" class="w-8 h-8"></i>
-</a>
-
-<!-- Navbar -->
-<nav class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-rose-100/80 shadow-sm">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex items-center justify-between h-20">
-      <a href="#topo" class="flex items-center gap-3 group">
-        <img src="./img/logo.jpg" alt="Deyamor Atelier Logo" width="412" height="313" class="w-12 h-12 rounded-2xl object-cover shadow-md border border-rose-200 group-hover:scale-105 transition">
-        <div class="leading-tight">
-          <span class="block text-xl font-black text-rose-600 italic serif">Deyamor</span>
-          <span class="block text-[10px] font-bold uppercase tracking-[0.25em] text-rose-400">Atelier</span>
-        </div>
-      </a>
-      
-      <div class="hidden md:flex items-center gap-8 text-xs font-bold uppercase tracking-widest text-rose-500">
-        <a href="#sobre" class="hover:text-rose-700 transition">Sobre</a>
-        <a href="#servicos" class="hover:text-rose-700 transition">Serviços</a>
-        <a href="#galeria" class="hover:text-rose-700 transition">Galeria</a>
-        <a href="#agenda" class="hover:text-rose-700 transition">Agenda</a>
-        <a href="#depoimentos" class="hover:text-rose-700 transition">Avaliações</a>
-        <a href="#contato" class="hover:text-rose-700 transition">Contato</a>
-      </div>
-
-      <div class="flex items-center gap-3">
-        <button onclick="openModal()" class="hidden sm:inline-flex btn-borda !py-2.5 !px-5 text-xs">
-          <i data-lucide="calculator" class="w-4 h-4"></i> Simular Orçamento
-        </button>
-        <button id="menuBtn" class="md:hidden p-2 text-rose-600 hover:bg-rose-50 rounded-xl transition" aria-label="Menu" aria-expanded="false">
-          <i data-lucide="menu" class="w-6 h-6"></i>
-        </button>
-      </div>
-    </div>
-
-    <!-- Menu mobile -->
-    <div id="mobileMenu" class="hidden md:hidden pb-6 pt-2 flex flex-col gap-3 text-xs font-bold uppercase tracking-widest text-rose-600 border-t border-rose-100">
-      <a href="#sobre" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Sobre</a>
-      <a href="#servicos" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Serviços</a>
-      <a href="#galeria" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Galeria</a>
-      <a href="#agenda" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Agenda</a>
-      <a href="#depoimentos" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Avaliações</a>
-      <a href="#contato" class="py-2 px-3 hover:bg-rose-50 rounded-lg">Contato</a>
-      <a href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="py-2 px-3 hover:bg-rose-50 rounded-lg">WhatsApp</a>
-    </div>
+<body>
+<header>
+  <div class="wrap barra">
+    <a href="#topo" class="marca"><img src="./img/coracao.webp" alt="" width="192" height="184"><span><b>Deyamor</b><small>Atelier</small></span></a>
+    <nav id="menu" aria-label="Principal">
+      <a href="#galeria">Galeria</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#pedido">Como pedir</a><a href="#depoimentos">Avaliações</a><a href="#duvidas">Dúvidas</a>
+    </nav>
+    <button id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button>
   </div>
-</nav>
+</header>
 
-<!-- Hero Section -->
-<section id="topo" class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative">
-  <div class="grid lg:grid-cols-12 gap-12 items-center">
-    <div class="lg:col-span-7">
-      <span class="tag mb-6 shadow-sm">
-        <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Uberlândia/MG • Enviamos para todo o Brasil
-      </span>
-      <h1 class="text-4xl sm:text-6xl font-black text-rose-900 mb-6 leading-[1.08]">
-        Vestidos e roupas <span class="italic text-rose-600 font-serif">sob medida</span> para momentos inesquecíveis.
-      </h1>
-      <p class="text-lg text-rose-900/75 mb-8 leading-relaxed max-w-xl">
-        O <strong>Deyamor Atelier</strong> cria peças exclusivas, feitas à mão com todo o carinho para festas, aniversários, batizados e ocasiões especiais. Meninas, meninos e linha adulta.
-      </p>
-      <div class="flex flex-col sm:flex-row gap-4">
-        <button onclick="openModal()" class="btn-amor">
-          <i data-lucide="sparkles" class="w-5 h-5"></i> Simular Orçamento Personalizado
-        </button>
-        <a href="#galeria" class="btn-borda">
-          <i data-lucide="image" class="w-4 h-4"></i> Ver Galeria de Fotos
-        </a>
+<main id="topo">
+<div class="hero">
+  <div class="wrap">
+    <div class="vitrine">
+      <a href="#galeria" class="arco lado"><img src="./img/cereja-menina.webp" alt="Menina com vestido de tema cereja" width="435" height="561"></a>
+      <a href="#galeria" class="arco meio"><img src="./img/azul-frente.webp" alt="Menina com vestido de festa azul em camadas" width="900" height="1349" fetchpriority="high"></a>
+      <a href="#galeria" class="arco lado"><img src="./img/menino-amarelo.webp" alt="Menino com jardineira amarela" width="435" height="585"></a>
+    </div>
+    <div class="texto">
+      <span class="tag"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg> Uberlândia/MG • Todo o Brasil</span>
+      <h1>Feito à mão, <em>sob medida</em> para a sua festa.</h1>
+      <p class="lead">Vestidos, temas e conjuntos exclusivos para meninas, meninos e adultos.</p>
+      <div class="acoes">
+        <button type="button" class="btn btn-1" data-pedir><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></svg> Pedir meu orçamento</button>
+        <a href="#galeria" class="btn btn-2"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path></svg> Ver as criações</a>
       </div>
-      
-      <div class="mt-10 flex items-center gap-6 pt-6 border-t border-rose-100">
-        <div class="flex items-center gap-2">
-          <span class="text-2xl font-black text-rose-600">8.6+</span>
-          <span class="text-xs font-bold text-rose-900/60 uppercase">Mil seguidores<br>no Instagram</span>
-        </div>
-        <div class="w-px h-8 bg-rose-200"></div>
-        <div class="flex items-center gap-2">
-          <span class="text-2xl font-black text-rose-600">100%</span>
-          <span class="text-xs font-bold text-rose-900/60 uppercase">Feito à mão<br>com acabamento fino</span>
-        </div>
+      <div class="numeros">
+        <div><b>8.6+</b><span>Mil seguidores<br>no Instagram</span></div>
+        <div><b>100%</b><span>Feito à mão<br>acabamento fino</span></div>
       </div>
     </div>
-
-    <div class="lg:col-span-5 relative">
-      <div class="absolute -inset-4 bg-gradient-to-tr from-rose-200 to-pink-100 rounded-[2.5rem] -rotate-2 opacity-70" aria-hidden="true"></div>
-      <div class="relative bg-white p-3 rounded-[2rem] shadow-xl border border-rose-100">
-        <img src="./img/nova3_6738.jpg" alt="Vestido de Alta Costura" width="1121" height="1680" class="w-full h-[440px] object-cover rounded-2xl shadow-inner">
-        <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg border border-rose-100 flex items-center gap-4">
-          <img src="./img/logo.jpg" alt="Logo" width="412" height="313" class="w-12 h-12 rounded-xl object-cover shadow-md border border-rose-200">
-          <div>
-            <p class="text-sm font-bold text-rose-900">Atendimento Personalizado</p>
-            <p class="text-xs text-rose-600 font-medium">Tiramos suas medidas e criamos do seu jeito</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Faixa de destaque -->
-<div class="fita py-5 border-y border-rose-100/80 shadow-sm">
-  <div class="max-w-7xl mx-auto px-4 flex flex-wrap items-center justify-center gap-x-12 gap-y-3 text-xs font-extrabold uppercase tracking-[0.2em] text-rose-600">
-    <span class="flex items-center gap-2"><i data-lucide="scissors" class="w-4 h-4 text-rose-500"></i> Sob Medida</span>
-    <span class="flex items-center gap-2"><i data-lucide="heart" class="w-4 h-4 text-rose-500"></i> Festa & Temáticos</span>
-    <span class="flex items-center gap-2"><i data-lucide="sparkles" class="w-4 h-4 text-rose-500"></i> Acabamento Fino</span>
-    <span class="flex items-center gap-2"><i data-lucide="truck" class="w-4 h-4 text-rose-500"></i> Envio para todo o Brasil</span>
   </div>
 </div>
 
-<!-- Sobre -->
-<section id="sobre" class="section-pad bg-white">
-  <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
-    <div class="relative">
-      <div class="absolute -inset-4 bg-rose-50 rounded-[2.5rem] rotate-1" aria-hidden="true"></div>
-      <img src="./img/nova4_6739.jpg" alt="Deyamor Atelier Criação" width="1121" height="1680" class="relative rounded-2xl shadow-xl object-cover w-full h-[480px] border border-rose-100">
+<div class="fita"><ul class="wrap">
+  <li><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><circle cx="6" cy="6" r="3"></circle><path d="M8.12 8.12 12 12"></path><path d="M20 4 8.12 15.88"></path><circle cx="6" cy="18" r="3"></circle><path d="M14.8 14.8 20 20"></path></svg> Sob medida</li><li><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg> Festa e temáticos</li><li><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></svg> Acabamento fino</li><li><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path><path d="M15 18H9"></path><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path><circle cx="17" cy="18" r="2"></circle><circle cx="7" cy="18" r="2"></circle></svg> Enviamos ao Brasil</li>
+</ul></div>
+
+<section id="galeria" class="branco">
+  <div class="wrap">
+    <div class="centro"><span class="tag">Nossas criações</span><h2>Galeria do ateliê</h2><p>Toque em uma foto para ampliar e pedir um modelo parecido.</p></div>
+    <div class="filtros" role="group" aria-label="Filtrar galeria">
+      <button type="button" data-f="" aria-pressed="true">Todos</button>
+      <button type="button" data-f="menina" aria-pressed="false">Meninas</button>
+      <button type="button" data-f="menino" aria-pressed="false">Meninos</button>
+      <button type="button" data-f="adulto" aria-pressed="false">Mãe e filha</button>
     </div>
-    
+    <div class="galeria">
+      <button type="button" class="foto" data-cat="menina" data-tipo="Modelo Temático"><img src="./img/rosa-lacos.webp" alt="Menina com vestido rosa de festa com barra de renda" width="800" height="1327" loading="lazy"><span>Vestido rosa com saia bordada</span></button>
+      <button type="button" class="foto" data-cat="menino" data-tipo="Conjunto Coordenado"><img src="./img/menino-amarelo.webp" alt="Menino com jardineira amarela e camisa branca" width="435" height="585" loading="lazy"><span>Conjunto infantil para menino</span></button>
+      <button type="button" class="foto" data-cat="menina adulto" data-tipo="Conjunto Coordenado"><img src="./img/mae-filha.webp" alt="Mãe e filha com vestidos amarelos combinando" width="366" height="379" loading="lazy"><span>Mãe e filha em amarelo</span></button>
+      <button type="button" class="foto" data-cat="menina" data-tipo="Vestido de Festa"><img src="./img/costas-coracao.webp" alt="Vestido amarelo claro com recorte de coração e laço nas costas" width="613" height="823" loading="lazy"><span>Costas com coração e laço</span></button>
+      <button type="button" class="foto" data-cat="menina" data-tipo="Modelo Temático"><img src="./img/cereja-menina.webp" alt="Menina com vestido rosa e branco com cerejas" width="435" height="561" loading="lazy"><span>Tema cereja</span></button>
+      <button type="button" class="foto" data-cat="menina" data-tipo="Vestido de Festa"><img src="./img/rosa-babados.webp" alt="Menina com vestido rosa de saia volumosa" width="435" height="585" loading="lazy"><span>Rosa com saia de babados</span></button>
+      <button type="button" class="foto" data-cat="menina" data-tipo="Modelo Temático"><img src="./img/laco-vermelho.webp" alt="Menina sentada com vestido rosa, branco e laço vermelho" width="435" height="584" loading="lazy"><span>Rosa e branco com laço vermelho</span></button>
+      <button type="button" class="foto" data-cat="menina" data-tipo="Vestido de Festa"><img src="./img/azul-costas.webp" alt="Vestido de festa azul visto de costas, com laço grande" width="800" height="1199" loading="lazy"><span>Vestido azul com laço nas costas</span></button>
+    </div>
+    <p class="dica">Tem mais modelos no <a href="https://www.instagram.com/deyamoratelier/" target="_blank" rel="noopener"><b><u>Instagram @deyamoratelier</u></b></a>.</p>
+  </div>
+</section>
+
+<section class="dupla" aria-labelledby="tmtf">
+  <div class="wrap duas">
+    <div class="par-fotos">
+      <img src="./img/mae-filha-rosa.webp" alt="Mãe ajeitando o vestido rosa da filha, as duas combinando" width="315" height="352" loading="lazy">
+      <img src="./img/mae-filha.webp" alt="Mãe e filha com vestidos amarelos combinando" width="366" height="379" loading="lazy">
+    </div>
     <div>
-      <span class="tag mb-4">Conheça o Ateliê</span>
-      <h2 class="text-3xl sm:text-4xl font-black text-rose-900 mb-6">Amor e dedicação em cada ponto e detalhe</h2>
-      <p class="text-rose-900/75 text-lg mb-6 leading-relaxed">
-        Comandado por <strong>Deylani</strong> em <strong>Uberlândia (MG)</strong>, o Deyamor Atelier nasceu da paixão por transformar tecidos em sonhos. Cada vestido, conjunto ou fantasia é elaborado de forma única, respeitando o conforto e a alegria de quem vai vestir.
-      </p>
-      
-      <div class="grid sm:grid-cols-2 gap-4 mb-8">
-        <div class="p-4 rounded-2xl bg-rose-50/60 border border-rose-100">
-          <div class="text-rose-600 font-bold mb-1 flex items-center gap-2">
-            <i data-lucide="check-circle" class="w-4 h-4"></i> Exclusividade
-          </div>
-          <p class="text-xs text-rose-900/70">Peças únicas criadas especialmente para o seu evento.</p>
-        </div>
-        <div class="p-4 rounded-2xl bg-rose-50/60 border border-rose-100">
-          <div class="text-rose-600 font-bold mb-1 flex items-center gap-2">
-            <i data-lucide="check-circle" class="w-4 h-4"></i> Conforto
-          </div>
-          <p class="text-xs text-rose-900/70">Tecidos selecionados que não pinicam e vestem com perfeição.</p>
-        </div>
-      </div>
-
-      <button onclick="openModal()" class="btn-amor">
-        Falar com a Deylani agora <i data-lucide="arrow-right" class="w-4 h-4"></i>
-      </button>
+      <span class="tag">Combinando</span>
+      <h2 id="tmtf">Tal mãe, <em>tal filha</em></h2>
+      <p>Looks coordenados para a festa e para as fotos ficarem na memória. Também para irmãos e para os meninos.</p>
+      <button type="button" class="btn btn-1" data-pedir="Conjunto Coordenado"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg> Quero combinar</button>
     </div>
   </div>
 </section>
 
-<!-- Serviços -->
-<section id="servicos" class="section-pad bg-rose-50/40">
-  <div class="max-w-7xl mx-auto">
-    <div class="text-center max-w-2xl mx-auto mb-16">
-      <span class="tag mb-4">O que fazemos</span>
-      <h2 class="text-3xl sm:text-4xl font-black text-rose-900 mb-4">Especialidades do Ateliê</h2>
-      <p class="text-rose-900/70 text-lg">Escolha o modelo, o tema e as cores. Nós transformamos sua ideia em realidade.</p>
-    </div>
-
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-      <div class="card-produto p-6 flex flex-col justify-between">
-        <div>
-          <span class="tag mb-4">Infantil</span>
-          <h3 class="text-xl font-bold text-rose-900 mb-2">Vestidos de Festa</h3>
-          <p class="text-sm text-rose-900/70 leading-relaxed mb-6">Aniversários, daminhas, batizados e formaturas com rodados incríveis e acabamento impecável.</p>
-        </div>
-        <button onclick="openModalWith('Vestido de Festa')" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
-          Pedir orçamento <i data-lucide="chevron-right" class="w-4 h-4"></i>
-        </button>
-      </div>
-
-      <div class="card-produto p-6 flex flex-col justify-between">
-        <div>
-          <span class="tag mb-4">Temáticos</span>
-          <h3 class="text-xl font-bold text-rose-900 mb-2">Modelos Temáticos</h3>
-          <p class="text-sm text-rose-900/70 leading-relaxed mb-6">Princesas, personagens, circos e festas à fantasia feitas sob medida para o aniversário dos pequenos.</p>
-        </div>
-        <button onclick="openModalWith('Modelo Temático')" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
-          Pedir orçamento <i data-lucide="chevron-right" class="w-4 h-4"></i>
-        </button>
-      </div>
-
-      <div class="card-produto p-6 flex flex-col justify-between">
-        <div>
-          <span class="tag mb-4">Conjuntos</span>
-          <h3 class="text-xl font-bold text-rose-900 mb-2">Conjuntos Coordenados</h3>
-          <p class="text-sm text-rose-900/70 leading-relaxed mb-6">Looks combinando para irmãos, tal mãe tal filha/filho e conjuntos sociais infantis para meninos.</p>
-        </div>
-        <button onclick="openModalWith('Conjunto Coordenado')" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
-          Pedir orçamento <i data-lucide="chevron-right" class="w-4 h-4"></i>
-        </button>
-      </div>
-
-      <div class="card-produto p-6 flex flex-col justify-between">
-        <div>
-          <span class="tag mb-4">Adulto</span>
-          <h3 class="text-xl font-bold text-rose-900 mb-2">Moda Adulta</h3>
-          <p class="text-sm text-rose-900/70 leading-relaxed mb-6">Vestidos para mães, madrinhas, convidadas e peças sob medida com caimento perfeito.</p>
-        </div>
-        <button onclick="openModalWith('Moda Adulta')" class="text-rose-600 font-bold text-xs uppercase tracking-wider flex items-center gap-1 hover:text-rose-800">
-          Pedir orçamento <i data-lucide="chevron-right" class="w-4 h-4"></i>
-        </button>
-      </div>
+<section id="servicos" class="rosado">
+  <div class="wrap">
+    <div class="centro"><span class="tag">O que fazemos</span><h2>Especialidades do ateliê</h2><p>Escolha o modelo, o tema e as cores. Nós transformamos sua ideia em realidade.</p></div>
+    <div class="cards">
+      <article class="card"><span class="tag">Infantil</span><h3>Vestidos de Festa</h3><p>Aniversários, daminhas, batizados e formaturas, com rodados incríveis e acabamento impecável.</p><button type="button" data-pedir="Vestido de Festa">Pedir orçamento <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg></button></article>
+      <article class="card"><span class="tag">Temáticos</span><h3>Modelos Temáticos</h3><p>Princesas, personagens, circos e festas à fantasia, sob medida para o aniversário dos pequenos.</p><button type="button" data-pedir="Modelo Temático">Pedir orçamento <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg></button></article>
+      <article class="card"><span class="tag">Conjuntos</span><h3>Conjuntos Coordenados</h3><p>Looks combinando para irmãos, tal mãe tal filha ou filho, e conjuntos sociais para meninos.</p><button type="button" data-pedir="Conjunto Coordenado">Pedir orçamento <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg></button></article>
+      <article class="card"><span class="tag">Adulto</span><h3>Moda Adulta</h3><p>Vestidos para mães, madrinhas e convidadas, e peças sob medida com caimento perfeito.</p><button type="button" data-pedir="Moda Adulta">Pedir orçamento <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg></button></article>
     </div>
   </div>
 </section>
 
-<!-- Galeria -->
-<section id="galeria" class="section-pad bg-white">
-  <div class="max-w-7xl mx-auto">
-    <div class="text-center max-w-2xl mx-auto mb-16">
-      <span class="tag mb-4">Nossas Criações</span>
-      <h2 class="text-3xl sm:text-4xl font-black text-rose-900 mb-4">Galeria de Trabalhos em Alta Definição</h2>
-      <p class="text-rose-900/70 text-lg">Fotos oficiais em alta resolução das peças confeccionadas com acabamento impecável.</p>
-    </div>
-
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-      <div class="card-produto group">
-        <div class="overflow-hidden aspect-[3/4] bg-rose-50">
-          <a href="./img/nova3_6738.jpg" target="_blank" rel="noopener" aria-label="Ampliar foto: Vestido Alta Costura" onclick="openLightbox('./img/nova3_6738.jpg'); return false;">
-            <img src="./img/nova3_6738.jpg" alt="Vestido Alta Costura" loading="lazy" width="1121" height="1680" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-          </a>
-        </div>
-        <div class="p-6">
-          <span class="tag mb-2">Alta Costura</span>
-          <h3 class="text-lg font-bold text-rose-900">Vestido de Festa Exclusivo</h3>
-          <p class="text-xs text-rose-900/60 mt-1">Confeccionado sob medida com riqueza de detalhes.</p>
-        </div>
-      </div>
-
-      <div class="card-produto group">
-        <div class="overflow-hidden aspect-[3/4] bg-rose-50">
-          <a href="./img/nova4_6739.jpg" target="_blank" rel="noopener" aria-label="Ampliar foto: Vestido Princesa" onclick="openLightbox('./img/nova4_6739.jpg'); return false;">
-            <img src="./img/nova4_6739.jpg" alt="Vestido Princesa" loading="lazy" width="1121" height="1680" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-          </a>
-        </div>
-        <div class="p-6">
-          <span class="tag mb-2">Coleção Luxo</span>
-          <h3 class="text-lg font-bold text-rose-900">Vestido Princesa com Tule Armado</h3>
-          <p class="text-xs text-rose-900/60 mt-1">Perfeito para aniversários e datas especiais.</p>
-        </div>
-      </div>
-
-      <div class="card-produto group">
-        <div class="overflow-hidden aspect-[3/4] bg-rose-50">
-          <a href="./img/nova1_6736.jpg" target="_blank" rel="noopener" aria-label="Ampliar foto: Conjunto Festa" onclick="openLightbox('./img/nova1_6736.jpg'); return false;">
-            <img src="./img/nova1_6736.jpg" alt="Conjunto Festa" loading="lazy" width="900" height="1200" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-          </a>
-        </div>
-        <div class="p-6">
-          <span class="tag mb-2">Infantil</span>
-          <h3 class="text-lg font-bold text-rose-900">Conjunto Temático Sob Medida</h3>
-          <p class="text-xs text-rose-900/60 mt-1">Conforto e elegância para os pequenos.</p>
-        </div>
-      </div>
-
-      <div class="card-produto group">
-        <div class="overflow-hidden aspect-[3/4] bg-rose-50">
-          <a href="./img/nova2_6737.jpg" target="_blank" rel="noopener" aria-label="Ampliar foto: Vestido Temático" onclick="openLightbox('./img/nova2_6737.jpg'); return false;">
-            <img src="./img/nova2_6737.jpg" alt="Vestido Temático" loading="lazy" width="801" height="1200" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-          </a>
-        </div>
-        <div class="p-6">
-          <span class="tag mb-2">Temático</span>
-          <h3 class="text-lg font-bold text-rose-900">Modelo Especial Temático</h3>
-          <p class="text-xs text-rose-900/60 mt-1">Criado exatamente conforme o tema da festa.</p>
-        </div>
-      </div>
-
-      <div class="card-produto group">
-        <div class="overflow-hidden aspect-[3/4] bg-rose-50">
-          <a href="./img/foto_nova_1000876716.jpg" target="_blank" rel="noopener" aria-label="Ampliar foto: Vestido Longo" onclick="openLightbox('./img/foto_nova_1000876716.jpg'); return false;">
-            <img src="./img/foto_nova_1000876716.jpg" alt="Vestido Longo" loading="lazy" width="844" height="1400" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-          </a>
-        </div>
-        <div class="p-6">
-          <span class="tag mb-2">Festa & Daminha</span>
-          <h3 class="text-lg font-bold text-rose-900">Vestido Longo Daminha</h3>
-          <p class="text-xs text-rose-900/60 mt-1">Caimento fluido e acabamento impecável.</p>
-        </div>
-      </div>
-
-      <div class="card-produto group">
-        <div class="overflow-hidden aspect-[3/4] bg-rose-50">
-          <a href="./img/p2_satin_mae.jpg" target="_blank" rel="noopener" aria-label="Ampliar foto: Tal Mãe Tal Filha" onclick="openLightbox('./img/p2_satin_mae.jpg'); return false;">
-            <img src="./img/p2_satin_mae.jpg" alt="Tal Mãe Tal Filha" loading="lazy" width="625" height="799" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-          </a>
-        </div>
-        <div class="p-6">
-          <span class="tag mb-2">Tal Mãe, Tal Filha</span>
-          <h3 class="text-lg font-bold text-rose-900">Conjunto Coordenado Satin</h3>
-          <p class="text-xs text-rose-900/60 mt-1">Harmonia perfeita para mãe e filha.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Agenda -->
-<section id="agenda" class="section-pad bg-rose-50/60 border-y border-rose-100">
-  <div class="max-w-4xl mx-auto text-center">
-    <span class="tag mb-4">Agenda do Ateliê</span>
-    <h2 class="text-3xl sm:text-4xl font-black text-rose-900 mb-4">Garanta sua data com antecedência</h2>
-    <p class="text-rose-900/75 text-lg mb-8 max-w-xl mx-auto">
-      Trabalhamos com produção exclusiva e artesanal. Nossa agenda de encomendas está aberta. Reserve o seu horário!
-    </p>
-    
-    <div class="bg-white p-8 sm:p-12 rounded-3xl shadow-xl border border-rose-100 max-w-2xl mx-auto text-left mb-8">
-      <div class="flex items-center justify-between pb-6 border-b border-rose-100 mb-6">
-        <div>
-          <span class="text-xs font-bold text-rose-500 uppercase tracking-widest">Status da Agenda</span>
-          <h3 class="text-xl font-black text-rose-900">Vagas Abertas para Encomendas</h3>
-        </div>
-        <span class="px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-700 text-xs font-bold uppercase tracking-wider animate-pulse">
-          ● Disponível
-        </span>
-      </div>
-      
-      <ul class="space-y-4 text-sm text-rose-900/80 mb-8 font-medium">
-        <li class="flex items-center gap-3"><i data-lucide="check" class="w-5 h-5 text-rose-600"></i> Atendimento com hora marcada</li>
-        <li class="flex items-center gap-3"><i data-lucide="check" class="w-5 h-5 text-rose-600"></i> Provas presenciais ou medição orientada online</li>
-        <li class="flex items-center gap-3"><i data-lucide="check" class="w-5 h-5 text-rose-600"></i> Prazo de confecção combinado conforme a data da sua festa</li>
+<section id="sobre" class="branco">
+  <div class="wrap duas">
+    <figure><img src="./img/cereja-atelie.webp" alt="Vestido rosa e branco com cerejas bordadas em um manequim" width="800" height="1067" loading="lazy"><figcaption>Cada detalhe bordado e acabado no ateliê</figcaption></figure>
+    <div>
+      <span class="tag">Conheça o ateliê</span>
+      <h2>Amor e dedicação em cada ponto</h2>
+      <p>Comandado por <strong>Deylani</strong> em <strong>Uberlândia (MG)</strong>, o Deyamor Atelier nasceu da paixão por transformar tecidos em sonhos. Cada vestido, conjunto ou fantasia é elaborado de forma única, respeitando o conforto e a alegria de quem vai vestir.</p>
+      <ul class="lista">
+        <li><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg><span><b>Exclusividade:</b> peças únicas criadas para o seu evento.</span></li>
+        <li><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M20 6 9 17l-5-5"></path></svg><span><b>Conforto:</b> tecidos selecionados que não pinicam.</span></li>
       </ul>
-
-      <button onclick="openModal()" class="btn-amor w-full justify-center">
-        Verificar Disponibilidade na Agenda <i data-lucide="calendar" class="w-4 h-4"></i>
-      </button>
+      <button type="button" class="btn btn-1" data-pedir>Falar com a Deylani <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button>
     </div>
   </div>
 </section>
 
-<!-- Depoimentos -->
-<section id="depoimentos" class="section-pad bg-white">
-  <div class="max-w-7xl mx-auto">
-    <div class="text-center max-w-2xl mx-auto mb-16">
-      <span class="tag mb-4">Depoimentos</span>
-      <h2 class="text-3xl sm:text-4xl font-black text-rose-900 mb-4">O que dizem nossas clientes</h2>
-      <p class="text-rose-900/70 text-lg">O carinho e a satisfação de quem já vestiu uma peça do Deyamor Atelier.</p>
-    </div>
-
-    <div class="grid md:grid-cols-3 gap-8">
-      <div class="p-8 rounded-3xl bg-rose-50/50 border border-rose-100 flex flex-col justify-between">
-        <p class="text-rose-900/80 text-sm italic mb-6 leading-relaxed">
-          "Simplesmente perfeito! O vestido da minha filha ficou impecável, todos elogiaram na festa de 5 anos. A Deylani é super atenciosa!"
-        </p>
-        <div>
-          <p class="font-bold text-rose-900 text-sm">Camila Mendonça</p>
-          <p class="text-xs text-rose-500 font-medium">Uberlândia / MG</p>
-        </div>
-      </div>
-
-      <div class="p-8 rounded-3xl bg-rose-50/50 border border-rose-100 flex flex-col justify-between">
-        <p class="text-rose-900/80 text-sm italic mb-6 leading-relaxed">
-          "Trabalho maravilhoso! Encomendei os conjuntos de tal mãe tal filha e superou todas as expectativas. Acabamento fino de verdade."
-        </p>
-        <div>
-          <p class="font-bold text-rose-900 text-sm">Juliana Souza</p>
-          <p class="text-xs text-rose-500 font-medium">Araguari / MG</p>
-        </div>
-      </div>
-
-      <div class="p-8 rounded-3xl bg-rose-50/50 border border-rose-100 flex flex-col justify-between">
-        <p class="text-rose-900/80 text-sm italic mb-6 leading-relaxed">
-          "Chegou super rápido e muito bem embalado. O tecido é macio, não machuca a criança e veste com um caimento lindo. Recomendo muito!"
-        </p>
-        <div>
-          <p class="font-bold text-rose-900 text-sm">Fernanda Lima</p>
-          <p class="text-xs text-rose-500 font-medium">São Paulo / SP</p>
-        </div>
-      </div>
-    </div>
+<section id="pedido" class="rosado">
+  <div class="wrap">
+    <div class="centro"><span class="tag">Como pedir</span><h2>Garanta sua data com antecedência</h2><span class="status">● Agenda aberta para encomendas</span></div>
+    <ol class="passos">
+      <li><h3>Conte sua ideia</h3><p>Preencha o formulário com a peça, o tamanho e a data. A mensagem chega pronta no WhatsApp.</p></li>
+      <li><h3>Medidas e prova</h3><p>Atendimento com hora marcada: prova presencial ou medição orientada online.</p></li>
+      <li><h3>Confecção e entrega</h3><p>O prazo é combinado conforme a data da sua festa. Também enviamos para todo o Brasil.</p></li>
+    </ol>
+    <div style="text-align:center"><button type="button" class="btn btn-1" data-pedir><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg> Consultar minha data</button></div>
   </div>
 </section>
 
-<!-- Contato / Rodapé -->
-<footer id="contato" class="bg-rose-950 text-rose-100 py-16 px-4 sm:px-6 lg:px-8">
-  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center pb-12 border-b border-rose-900">
-    <div class="flex items-center gap-6">
-      <img src="./img/logo.jpg" alt="Logo" width="412" height="313" class="w-20 h-20 rounded-2xl object-cover border-2 border-rose-800 shadow-xl">
-      <div>
-        <span class="text-xs font-bold text-rose-400 uppercase tracking-widest block mb-1">Deyamor Atelier</span>
-        <h2 class="text-2xl sm:text-3xl font-black text-white mb-2">Pronta para encomendar seu vestido dos sonhos?</h2>
-        <p class="text-rose-300 text-xs leading-relaxed">Uberlândia/MG • Envio para todo o Brasil</p>
-      </div>
+<section id="depoimentos" class="branco">
+  <div class="wrap">
+    <div class="centro"><span class="tag">Depoimentos</span><h2>O que dizem nossas clientes</h2></div>
+    <div class="depo">
+      <figure><blockquote>"Simplesmente perfeito! O vestido da minha filha ficou impecável, todos elogiaram na festa de 5 anos. A Deylani é super atenciosa!"</blockquote><figcaption><b>Camila Mendonça</b><small>Uberlândia / MG</small></figcaption></figure>
+      <figure><blockquote>"Trabalho maravilhoso! Encomendei os conjuntos de tal mãe tal filha e superou todas as expectativas. Acabamento fino de verdade."</blockquote><figcaption><b>Juliana Souza</b><small>Araguari / MG</small></figcaption></figure>
+      <figure><blockquote>"Chegou super rápido e muito bem embalado. O tecido é macio, não machuca a criança e veste com um caimento lindo. Recomendo muito!"</blockquote><figcaption><b>Fernanda Lima</b><small>São Paulo / SP</small></figcaption></figure>
     </div>
-    <div class="flex flex-col sm:flex-row gap-4 justify-start md:justify-end">
-      <a href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Quero%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="px-8 py-4 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm tracking-wide shadow-lg shadow-emerald-500/30 transition flex items-center justify-center gap-2">
-        <i data-lucide="message-circle" class="w-5 h-5"></i> Chamar no WhatsApp
-      </a>
-      <a href="https://www.instagram.com/deyamoratelier/" target="_blank" rel="noopener" class="px-8 py-4 rounded-full border border-rose-800 hover:bg-rose-900 text-white font-bold text-sm tracking-wide transition flex items-center justify-center gap-2">
-        <i data-lucide="instagram" class="w-5 h-5"></i> Instagram
-      </a>
+    <p class="deslize">Deslize para ver mais →</p>
+  </div>
+</section>
+
+<section id="duvidas" class="rosado">
+  <div class="wrap">
+    <div class="centro"><span class="tag">Dúvidas</span><h2>Perguntas frequentes</h2></div>
+    <div class="faq">
+      <details><summary>Como faço meu pedido?</summary><p>Toque em "Pedir orçamento", preencha os dados e envie a mensagem pelo WhatsApp.</p></details>
+      <details><summary>Qual é o prazo?</summary><p>O prazo de confecção é combinado conforme a data da sua festa. Vale pedir com antecedência.</p></details>
+      <details><summary>Preciso ir ao ateliê tirar medidas?</summary><p>Não. Há prova presencial, com hora marcada, ou medição orientada online.</p></details>
+      <details><summary>Vocês enviam para outras cidades?</summary><p>Sim, enviamos para todo o Brasil.</p></details>
+      <details><summary>Fazem roupa de menino e de adulto?</summary><p>Sim: meninas, meninos e linha adulta.</p></details>
+      <details><summary>Quanto custa?</summary><p>O valor depende do modelo, do tamanho e dos detalhes. Peça um orçamento pelo WhatsApp.</p></details>
     </div>
   </div>
+</section>
+</main>
 
-  <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-rose-400">
-    <div class="flex items-center gap-2">
-      <span class="text-lg">💖</span>
-      <span class="font-bold text-rose-200">Deyamor Atelier</span> — Uberlândia/MG
+<footer>
+  <div class="wrap">
+    <h2>Pronta para o vestido dos sonhos?</h2>
+    <p>Deyamor Atelier • Uberlândia/MG • Envio para todo o Brasil</p>
+    <div class="acoes">
+      <a class="btn btn-zap" href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg> Chamar no WhatsApp</a>
+      <a class="btn btn-2" href="https://www.instagram.com/deyamoratelier/" target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg> Instagram</a>
     </div>
-    <p>© 2026 Deyamor Atelier. Todos os direitos reservados.</p>
+    <small>© <span id="ano">2027</span> Deyamor Atelier. Todos os direitos reservados.</small>
   </div>
 </footer>
 
-<!-- LIGHTBOX da Galeria -->
-<div id="lightbox" class="fixed inset-0 z-50 flex items-center justify-center bg-black/90 p-4 hidden" role="dialog" aria-modal="true" aria-label="Foto ampliada da galeria">
-  <button onclick="closeLightbox()" class="absolute top-4 right-4 p-2 text-white bg-white/10 hover:bg-white/20 rounded-full transition" aria-label="Fechar foto ampliada">
-    <i data-lucide="x" class="w-7 h-7"></i>
-  </button>
-  <img id="lightboxImg" src="" alt="Foto ampliada da galeria" class="max-w-full max-h-[85vh] rounded-2xl shadow-2xl">
+<div class="barrinha">
+  <a class="btn btn-zap" href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg> WhatsApp</a>
+  <button type="button" class="btn btn-1" data-pedir>Pedir orçamento</button>
 </div>
 
-<!-- MODAL DE ORÇAMENTO INTERATIVO -->
-<div id="budgetModal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm hidden p-4" role="dialog" aria-modal="true" aria-label="Simular orçamento pelo WhatsApp">
-  <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-rose-100 relative animate-in fade-in zoom-in duration-200">
-    <button onclick="closeModal()" aria-label="Fechar janela de orçamento" class="absolute top-6 right-6 p-2 text-rose-400 hover:text-rose-700 rounded-full hover:bg-rose-50 transition">
-      <i data-lucide="x" class="w-6 h-6"></i>
-    </button>
-    
-    <div class="flex items-center gap-3 mb-6">
-      <div class="w-10 h-10 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center font-bold">
-        💖
-      </div>
-      <div>
-        <h3 class="text-xl font-black text-rose-900">Simular Orçamento</h3>
-        <p class="text-xs text-rose-600 font-medium">Preencha e envie direto para o WhatsApp da Deylani</p>
-      </div>
-    </div>
+<a class="zap" href="https://wa.me/5534998959666?text=Ol%C3%A1%2C%20Deylani!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg></a>
 
-    <form id="budgetForm" onsubmit="sendWhatsAppBudget(event)" class="space-y-4">
-      <div>
-        <label class="block text-xs font-bold text-rose-900 uppercase tracking-wider mb-1.5">Seu Nome</label>
-        <input type="text" id="clientName" required placeholder="Ex: Maria Silva" class="w-full px-4 py-3 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500 text-sm">
-      </div>
-
-      <div>
-        <label class="block text-xs font-bold text-rose-900 uppercase tracking-wider mb-1.5">Tipo de Peça / Serviço</label>
-        <select id="pieceType" class="w-full px-4 py-3 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500 text-sm bg-white">
-          <option value="Vestido de Festa">Vestido de Festa</option>
-          <option value="Modelo Temático">Modelo Temático</option>
-          <option value="Conjunto Coordenado">Conjunto Coordenado</option>
-          <option value="Moda Adulta">Moda Adulta</option>
-          <option value="Outro Modelo Sob Medida">Outro Modelo Sob Medida</option>
-        </select>
-      </div>
-
-      <div class="grid grid-cols-2 gap-4">
-        <div>
-          <label class="block text-xs font-bold text-rose-900 uppercase tracking-wider mb-1.5">Idade / Tamanho</label>
-          <input type="text" id="pieceSize" required placeholder="Ex: 5 anos / M" class="w-full px-4 py-3 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500 text-sm">
-        </div>
-        <div>
-          <label class="block text-xs font-bold text-rose-900 uppercase tracking-wider mb-1.5">Data do Evento</label>
-          <input type="text" id="eventDate" required placeholder="Ex: 15/05/2026" class="w-full px-4 py-3 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500 text-sm">
-        </div>
-      </div>
-
-      <div>
-        <label class="block text-xs font-bold text-rose-900 uppercase tracking-wider mb-1.5">Observações / Tema / Cores</label>
-        <textarea id="pieceObs" rows="3" placeholder="Ex: Vestido rodado cor rosa bebê com laço dourado..." class="w-full px-4 py-3 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500 text-sm"></textarea>
-      </div>
-
-      <button type="submit" class="btn-amor w-full justify-center !py-4 text-sm mt-2">
-        <i data-lucide="message-circle" class="w-5 h-5"></i> Enviar Orçamento via WhatsApp
-      </button>
-    </form>
+<dialog id="zoom" aria-label="Foto ampliada">
+  <button type="button" class="fechar" data-fechar aria-label="Fechar"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
+  <img id="zoomImg" alt="">
+  <p id="zoomTxt" aria-live="polite"></p>
+  <div class="zbar">
+    <button type="button" class="fechar" id="ant" aria-label="Foto anterior"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m15 18-6-6 6-6"></path></svg></button>
+    <button type="button" class="btn btn-1" id="quero">Quero um parecido</button>
+    <button type="button" class="fechar" id="prox" aria-label="Próxima foto"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg></button>
   </div>
-</div>
+</dialog>
+
+<dialog id="modal" aria-labelledby="mTitulo">
+  <div class="topo"><h3 id="mTitulo">Pedir orçamento</h3><button type="button" class="fechar" data-fechar aria-label="Fechar"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div>
+  <form id="form">
+    <div id="ref" hidden><img alt=""><span></span></div>
+    <label>Seu nome<input name="nome" required autocomplete="name" placeholder="Ex: Maria Silva"></label>
+    <fieldset><legend>O que você quer?</legend><label class="chip"><input type="radio" name="peca" value="Vestido de Festa" checked><span>Vestido de festa</span></label><label class="chip"><input type="radio" name="peca" value="Modelo Temático"><span>Temático</span></label><label class="chip"><input type="radio" name="peca" value="Conjunto Coordenado"><span>Conjunto</span></label><label class="chip"><input type="radio" name="peca" value="Moda Adulta"><span>Adulto</span></label><label class="chip"><input type="radio" name="peca" value="Outro Modelo Sob Medida"><span>Outro</span></label></fieldset>
+    <div class="par">
+      <label>Idade / tamanho<input name="tam" required placeholder="Ex: 5 anos"></label>
+      <label>Data do evento<input name="data" type="date" required></label>
+    </div>
+    <p id="faltam" aria-live="polite" hidden></p>
+    <label>Tema, cores, detalhes<textarea name="obs" rows="3" placeholder="Ex: rosa bebê com laço dourado"></textarea></label>
+    <button type="submit" class="btn btn-1"><svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="ic" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg> Enviar pelo WhatsApp</button>
+  </form>
+</dialog>
 
 <script>
-  lucide.createIcons();
+(function(){
+  var $=function(s){return document.querySelector(s)};
+  var menu=$('#menu'), mb=$('#menuBtn'), modal=$('#modal'), zoom=$('#zoom'), form=$('#form'), ref=$('#ref');
+  var fotos=[].slice.call(document.querySelectorAll('.foto')), atual=null, foto=null;
+  $('#ano').textContent=new Date().getFullYear();
+  var zap=$('.zap'), barra=$('.barrinha'), verZap=function(){var topo=scrollY<420;zap.classList.toggle('oculto',topo);barra.classList.toggle('oculto',topo)};
+  addEventListener('scroll',verZap,{passive:true});verZap();
 
-  // Lightbox da galeria
-  const lightbox = document.getElementById('lightbox');
-  const lightboxImg = document.getElementById('lightboxImg');
-  function openLightbox(src) {
-    if (!src) return;
-    lightboxImg.setAttribute('src', src);
-    lightbox.classList.remove('hidden');
+  function fecharMenu(){menu.classList.remove('aberto');mb.setAttribute('aria-expanded','false')}
+  mb.addEventListener('click',function(){var a=menu.classList.toggle('aberto');mb.setAttribute('aria-expanded',a)});
+  menu.addEventListener('click',function(e){if(e.target.closest('a'))fecharMenu()});
+  document.addEventListener('click',function(e){if(!e.target.closest('header'))fecharMenu()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')fecharMenu()});
+
+  function pedir(tipo, escolhida){
+    fecharMenu();
+    var d=new Date(), p=function(n){return String(n).padStart(2,'0')};
+    form.data.min=d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate());
+    if(tipo) form.peca.value=tipo;
+    foto=escolhida||null;
+    ref.hidden=!foto;
+    if(foto){ref.querySelector('img').src=foto.querySelector('img').src;ref.querySelector('span').textContent='Modelo: '+foto.textContent.trim()}
+    modal.showModal();
   }
-  function closeLightbox() {
-    lightboxImg.removeAttribute('src');
-    lightbox.classList.add('hidden');
+  document.querySelectorAll('[data-pedir]').forEach(function(b){b.addEventListener('click',function(){pedir(b.dataset.pedir)})});
+
+  function visiveis(){return fotos.filter(function(f){return !f.hidden})}
+  function mostrar(f){
+    atual=f;var i=f.querySelector('img');
+    $('#zoomImg').src=i.src;$('#zoomImg').alt=i.alt;$('#zoomTxt').textContent=f.textContent.trim();
   }
-  if (lightbox) {
-    lightbox.addEventListener('click', (e) => {
-      if (e.target === lightbox) closeLightbox();
+  function passo(n){var v=visiveis();mostrar(v[(v.indexOf(atual)+n+v.length)%v.length]);var um=v.length<2;$('#ant').hidden=$('#prox').hidden=um}
+  fotos.forEach(function(f){f.addEventListener('click',function(){mostrar(f);passo(0);zoom.showModal()})});
+  $('#ant').addEventListener('click',function(){passo(-1)});
+  $('#prox').addEventListener('click',function(){passo(1)});
+  zoom.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')passo(-1);if(e.key==='ArrowRight')passo(1)});
+  var x0=null;
+  zoom.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  zoom.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)passo(dx<0?1:-1);x0=null});
+  $('#quero').addEventListener('click',function(){zoom.close();pedir(atual.dataset.tipo,atual)});
+
+  [modal,zoom].forEach(function(d){
+    d.addEventListener('click',function(e){if(e.target===d||e.target.closest('[data-fechar]'))d.close()});
+  });
+
+  document.querySelectorAll('.filtros button').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.filtros button').forEach(function(o){o.setAttribute('aria-pressed',o===b)});
+      fotos.forEach(function(f){f.hidden=!!b.dataset.f&&f.dataset.cat.split(' ').indexOf(b.dataset.f)<0});
     });
-  }
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      closeModal();
-      closeLightbox();
-    }
   });
 
-  // Menu mobile toggle
-  const menuBtn = document.getElementById('menuBtn');
-  const mobileMenu = document.getElementById('mobileMenu');
-  menuBtn.addEventListener('click', () => {
-    const agoraAberto = !mobileMenu.classList.contains('hidden');
-    menuBtn.setAttribute('aria-expanded', String(!agoraAberto));
-    mobileMenu.classList.toggle('hidden');
+  form.data.addEventListener('input',function(){
+    var el=$('#faltam'), h=new Date();h.setHours(0,0,0,0);
+    var n=Math.round((new Date(form.data.value+'T00:00')-h)/864e5);
+    el.hidden=!(n>=0);
+    el.textContent=n===0?'A festa é hoje: chame no WhatsApp para saber se dá tempo.':(n===1?'Falta 1 dia':'Faltam '+n+' dias')+' para a sua festa'+(n<20?'. Vale enviar hoje mesmo.':' 🎉');
   });
-
-  // Modal functions
-  const modal = document.getElementById('budgetModal');
-  const pieceTypeSelect = document.getElementById('pieceType');
-
-  function openModal() {
-    modal.classList.remove('hidden');
+  if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io=new IntersectionObserver(function(l){l.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visto');io.unobserve(e.target)}})},{rootMargin:'0px 0px -30px'});
+    document.querySelectorAll('.centro,.foto,.card,.passos li,.par-fotos,.faq details').forEach(function(el){el.classList.add('surge');io.observe(el)});
   }
 
-  function openModalWith(type) {
-    modal.classList.remove('hidden');
-    if(pieceTypeSelect) {
-      pieceTypeSelect.value = type;
-    }
-  }
-
-  function closeModal() {
-    modal.classList.add('hidden');
-  }
-
-  // Fechar modal clicando fora
-  modal.addEventListener('click', (e) => {
-    if(e.target === modal) closeModal();
-  });
-
-  function sendWhatsAppBudget(e) {
+  form.addEventListener('submit',function(e){
     e.preventDefault();
-    const name = document.getElementById('clientName').value;
-    const type = document.getElementById('pieceType').value;
-    const size = document.getElementById('pieceSize').value;
-    const date = document.getElementById('eventDate').value;
-    const obs = document.getElementById('pieceObs').value;
-
-    const msg = `Olá, Deylani! Meu nome é *${name}*. Vim pelo site e gostaria de solicitar um orçamento:\n\n👗 *Peça:* ${type}\n📏 *Tamanho/Idade:* ${size}\n📅 *Data do Evento:* ${date}\n💬 *Detalhes:* ${obs}`;
-    const url = `https://wa.me/5534998959666?text=${encodeURIComponent(msg)}`;
-    window.open(url, '_blank');
-    closeModal();
-  }
+    var msg='Olá, Deylani! Meu nome é *'+form.nome.value.trim()+'*. Vim pelo site e gostaria de um orçamento:\n\n'+
+      '👗 *Peça:* '+form.peca.value+'\n📏 *Tamanho/Idade:* '+form.tam.value.trim()+
+      '\n📅 *Data do evento:* '+form.data.value.split('-').reverse().join('/')+
+      (foto?'\n📷 *Modelo do site:* '+foto.textContent.trim()+(/^http/.test(foto.querySelector('img').src)?' ('+foto.querySelector('img').src+')':''):'')+
+      (form.obs.value.trim()?'\n💬 *Detalhes:* '+form.obs.value.trim():'');
+    modal.close();
+    // mesma aba: o navegador do Instagram costuma bloquear janelas novas
+    location.href='https://wa.me/5534998959666?text='+encodeURIComponent(msg);
+  });
+})();
 </script>
 </body>
 </html>
